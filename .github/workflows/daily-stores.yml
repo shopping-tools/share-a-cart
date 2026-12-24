@@ -1,0 +1,66 @@
+name: Daily Store Pages Drip (10 stores/day)
+
+on:
+  schedule:
+    # Runs every day at 09:15 UTC
+    - cron: "15 9 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Number of queued stores to publish"
+        required: false
+        default: "10"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-stores-drip
+  cancel-in-progress: false
+
+jobs:
+  drip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Drip-publish next batch of stores
+        env:
+          DRIP_COUNT: ${{ github.event.inputs.count || '10' }}
+        run: |
+          python3 scripts/drip_stores.py --count "$DRIP_COUNT"
+
+      - name: Validate generated HTML, JSON-LD, UTM links, and sitemap
+        run: |
+          python3 -c '
+          import json, pathlib, re, xml.etree.ElementTree as ET
+          docs = pathlib.Path("docs")
+          html_files = sorted(docs.rglob("*.html"))
+          for hf in html_files:
+              text = hf.read_text(encoding="utf-8")
+              for b in re.findall(r"<script type=\"application/ld\+json\">(.*?)</script>", text, re.S):
+                  json.loads(b)
+              for href in re.findall(r"href=\"(https://chromewebstore\.google\.com[^\"]+)\"", text):
+                  assert "utm_source=" in href and "utm_campaign=share-a-cart" in href, f"Missing UTM in {hf}"
+          ET.parse(docs / "sitemap.xml")
+          print(f"Validated {len(html_files)} HTML pages and sitemap.xml")
+          '
+
+      - name: Commit and push new store pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stores.json data/store_queue.json docs/ llms.txt
+          if git diff --cached --quiet; then
+            echo "No new stores to commit."
+            exit 0
+          fi
+          COUNT=$(python3 -c 'import json; print(json.load(open("data/stores.json"))["totalStores"])')
+          git commit -m "Add daily batch of supported store pages (total: ${COUNT})"
+          git push origin main

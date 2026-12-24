@@ -7,7 +7,7 @@
   "repoUrl": "https://github.com/shopping-tools/share-a-cart",
   "privacyPolicyUrl": "https://corebox.fyi/privacy-policy/share-a-cart",
   "lastUpdated": "2026-12-24",
-  "totalStores": 288,
+  "totalStores": 298,
   "categories": [
     {
       "slug": "grocery-and-delivery",
@@ -25,19 +25,19 @@
       "slug": "electronics-and-tech",
       "name": "Electronics & Tech",
       "description": "Computers, cameras, components, audio gear, 3D printers, and smart home stores.",
-      "count": 36
+      "count": 37
     },
     {
       "slug": "fashion-and-apparel",
       "name": "Fashion & Apparel",
       "description": "Clothing, footwear, luxury fashion, workwear, and accessories.",
-      "count": 62
+      "count": 67
     },
     {
       "slug": "home-furniture-and-hardware",
       "name": "Home, Furniture & Hardware",
       "description": "Furniture, home improvement, tools, kitchenware, and industrial supplies.",
-      "count": 38
+      "count": 39
     },
     {
       "slug": "office-school-and-business",
@@ -49,13 +49,13 @@
       "slug": "beauty-and-health",
       "name": "Beauty & Health",
       "description": "Skincare, cosmetics, personal care, and pharmacy retailers.",
-      "count": 9
+      "count": 11
     },
     {
       "slug": "sports-and-outdoors",
       "name": "Sports & Outdoors",
       "description": "Athletic equipment, outdoor gear, team sports, and golf stores.",
-      "count": 7
+      "count": 8
     },
     {
       "slug": "hobby-books-pets-and-music",
@@ -204,6 +204,18 @@
       "note": ""
     },
     {
+      "id": "allbirds",
+      "slug": "allbirds",
+      "name": "Allbirds",
+      "domain": "allbirds.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "allegro",
       "slug": "allegro",
       "name": "Allegro",
@@ -212,6 +224,18 @@
       "categoryName": "General Retail & Marketplaces",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "aloyoga",
+      "slug": "alo-yoga",
+      "name": "Alo Yoga",
+      "domain": "aloyoga.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -245,6 +269,18 @@
       "categoryName": "Ecommerce Platforms",
       "popular": false,
       "isPlatform": true,
+      "note": ""
+    },
+    {
+      "id": "anker",
+      "slug": "anker",
+      "name": "Anker",
+      "domain": "anker.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -1238,6 +1274,18 @@
       "note": ""
     },
     {
+      "id": "glossier",
+      "slug": "glossier",
+      "name": "Glossier",
+      "domain": "glossier.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "grainger",
       "slug": "grainger",
       "name": "Grainger",
@@ -1268,6 +1316,18 @@
       "categoryName": "Hobby, Books, Pets & Music",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "gymshark",
+      "slug": "gymshark",
+      "name": "Gymshark",
+      "domain": "gymshark.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -2228,6 +2288,18 @@
       "note": ""
     },
     {
+      "id": "rarebeauty",
+      "slug": "rare-beauty",
+      "name": "Rare Beauty",
+      "domain": "rarebeauty.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "raymourflanigan",
       "slug": "raymourflanigan",
       "name": "Raymour & Flanigan",
@@ -2536,6 +2608,18 @@
       "note": ""
     },
     {
+      "id": "skims",
+      "slug": "skims",
+      "name": "SKIMS",
+      "domain": "skims.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "snapdeal",
       "slug": "snapdeal",
       "name": "Snapdeal",
@@ -2588,6 +2672,18 @@
       "categoryName": "Fashion & Apparel",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "stanley1913",
+      "slug": "stanley-1913",
+      "name": "Stanley 1913",
+      "domain": "stanley1913.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -2976,6 +3072,18 @@
       "note": ""
     },
     {
+      "id": "vuori",
+      "slug": "vuori",
+      "name": "Vuori",
+      "domain": "vuoriclothing.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "wbmason",
       "slug": "wbmason",
       "name": "W.B. Mason",
@@ -3171,6 +3279,18 @@
       "categoryName": "Fashion & Apparel",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "yeti",
+      "slug": "yeti",
+      "name": "YETI",
+      "domain": "yeti.com",
+      "category": "sports-and-outdoors",
+      "categoryName": "Sports & Outdoors",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
