@@ -247,7 +247,7 @@
       "categoryName": "General Retail & Marketplaces",
       "popular": true,
       "isPlatform": false,
-      "note": "CartShare detects separate Amazon carts automatically, including your main Amazon cart, Amazon Fresh, and Whole Foods Market. When multiple carts are present, you choose which one to package before generating the 5-character code."
+      "note": "CartShare detects separate Amazon carts when you have items in your main cart, Amazon Fresh, or Whole Foods Market. Pick which basket to package before generating the 5-character code."
     },
     {
       "id": "ae",
@@ -369,7 +369,7 @@
       "categoryName": "Electronics & Tech",
       "popular": true,
       "isPlatform": false,
-      "note": "Popular with photo, video, and audio teams sending camera kits and production gear lists for client or producer checkout."
+      "note": "Photo, video, and audio crews use CartShare on B&H Photo to send camera kits and production gear lists directly to a client or producer for checkout."
     },
     {
       "id": "backmarket",
@@ -457,7 +457,7 @@
       "categoryName": "Ecommerce Platforms",
       "popular": false,
       "isPlatform": true,
-      "note": "CartShare detects BigCommerce storefronts automatically, allowing cart sharing on thousands of independent retail and B2B stores built on BigCommerce."
+      "note": "CartShare recognizes BigCommerce storefronts automatically, so you can share carts across independent retail and B2B shops built on BigCommerce."
     },
     {
       "id": "bjs",
@@ -1427,7 +1427,7 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": true,
       "isPlatform": false,
-      "note": "Ideal for contractors, renovations, and DIY material lists. Send a full Home Depot materials cart to a client or project manager for one-click approval."
+      "note": "Contractors and homeowners can package a Home Depot materials cart with exact SKUs and quantities and send one link for approval."
     },
     {
       "id": "homeimprovementsupply",
@@ -1482,7 +1482,7 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": true,
       "isPlatform": false,
-      "note": "Useful for room planning, apartment moves, and interior design proposals. Share multi-item IKEA furniture and hardware lists with exact quantities."
+      "note": "For room plans, apartment moves, or interior layouts, CartShare packages multi-item IKEA furniture and hardware lists with exact quantities intact."
     },
     {
       "id": "instacart",
@@ -1493,7 +1493,7 @@
       "categoryName": "Grocery & Delivery",
       "popular": true,
       "isPlatform": false,
-      "note": "Great for shared household grocery runs or team office restocks. CartShare packages items and quantities from your active Instacart store cart into one link."
+      "note": "CartShare reads the items and quantities from your active Instacart store cart and turns them into one link for shared household groceries or office restocks."
     },
     {
       "id": "jcrew",
@@ -1713,7 +1713,7 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": true,
       "isPlatform": false,
-      "note": "Built for contractor material estimates and home project lists. Share exact SKUs and quantities from your Lowe's cart without copying part numbers."
+      "note": "Send a full Lowe's materials list with exact SKUs and quantities in one link instead of copying part numbers into a spreadsheet."
     },
     {
       "id": "lululemon",
@@ -1757,7 +1757,7 @@
       "categoryName": "Ecommerce Platforms",
       "popular": false,
       "isPlatform": true,
-      "note": "CartShare detects Magento and Adobe Commerce storefronts automatically, supporting multi-item cart transfer across compatible stores."
+      "note": "CartShare detects Magento and Adobe Commerce storefronts automatically for multi-item cart transfer across compatible shops."
     },
     {
       "id": "manomano",
@@ -1867,7 +1867,7 @@
       "categoryName": "Electronics & Tech",
       "popular": true,
       "isPlatform": false,
-      "note": "Share complete PC component builds and accessories from Micro Center in one link instead of pasting a dozen individual product pages."
+      "note": "Share a full PC parts build and accessories from Micro Center in one link instead of pasting a dozen separate product pages."
     },
     {
       "id": "microsoft",
@@ -1977,7 +1977,7 @@
       "categoryName": "Electronics & Tech",
       "popular": true,
       "isPlatform": false,
-      "note": "Handy for sharing custom PC builds and component lists so friends or clients can load every part into their Newegg cart at once."
+      "note": "Package a custom PC build or component list on Newegg so a friend or client can load every part into their own cart at once."
     },
     {
       "id": "next",
@@ -2219,7 +2219,7 @@
       "categoryName": "Ecommerce Platforms",
       "popular": false,
       "isPlatform": true,
-      "note": "CartShare supports PrestaShop storefronts automatically, reading item SKUs and quantities directly from the active browser session."
+      "note": "CartShare recognizes PrestaShop storefronts automatically and reads item SKUs and quantities from your active browser session."
     },
     {
       "id": "prettylittlething",
@@ -2572,7 +2572,7 @@
       "categoryName": "Ecommerce Platforms",
       "popular": true,
       "isPlatform": true,
-      "note": "CartShare detects Shopify storefronts automatically, including custom domains running Shopify Online Store or Shopify GraphQL carts. Any independent brand built on Shopify works without waiting for a store-specific update."
+      "note": "CartShare detects Shopify storefronts automatically, including custom domains on Shopify Online Store and Shopify GraphQL carts. Independent brands running on Shopify work without a store-specific update."
     },
     {
       "id": "shopline",
@@ -2661,7 +2661,7 @@
       "categoryName": "Ecommerce Platforms",
       "popular": false,
       "isPlatform": true,
-      "note": "CartShare supports Squarespace Commerce storefronts automatically across custom domains."
+      "note": "CartShare recognizes Squarespace Commerce storefronts automatically across custom domains."
     },
     {
       "id": "ssense",
@@ -2783,7 +2783,7 @@
       "categoryName": "General Retail & Marketplaces",
       "popular": true,
       "isPlatform": false,
-      "note": "Works for shipping, Order Pickup, and Drive Up items placed in your Target.com cart. Recipients keep any existing items already in their Target cart."
+      "note": "CartShare works with shipping, Order Pickup, and Drive Up items in your Target.com cart. Existing items in the recipient's Target cart stay put."
     },
     {
       "id": "tcgplayer",
@@ -3136,7 +3136,7 @@
       "categoryName": "General Retail & Marketplaces",
       "popular": true,
       "isPlatform": false,
-      "note": "CartShare includes an optional Walmart setting in extension options that lets recipients adopt the sender's Walmart store location for Pickup and Delivery orders, or keep their own local store."
+      "note": "CartShare has an optional Walmart setting in extension options that lets recipients adopt the sender's Pickup and Delivery store location or keep their own local store."
     },
     {
       "id": "wayfair",
@@ -3257,7 +3257,7 @@
       "categoryName": "Ecommerce Platforms",
       "popular": false,
       "isPlatform": true,
-      "note": "CartShare supports Wix eCommerce storefronts automatically when items are added to the storefront cart."
+      "note": "CartShare detects Wix eCommerce storefronts automatically once items are added to the shop cart."
     },
     {
       "id": "woot",

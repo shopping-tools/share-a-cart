@@ -1,36 +1,36 @@
 # Share a Shopping Cart in One Click with CartShare
 
-**CartShare** is a free Chrome extension that lets you share and receive full shopping carts across **288+ supported online stores, grocers, and ecommerce platforms** in one click. Instead of pasting a dozen product links or handing over your store password, CartShare turns your active basket into a 5-character code and short link that loads every item and quantity into the recipient's own cart.
+CartShare is a free Chrome extension for sharing and receiving shopping carts across 298+ online stores, grocers, and ecommerce platforms. Instead of pasting a dozen product links or handing over your store password, CartShare packages your active basket into a 5-character code and short link that loads every item and quantity into the recipient's own cart.
 
-- **Install from Chrome Web Store (Free):** [CartShare - Share Shopping Carts & Baskets](https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=github&utm_medium=readme&utm_campaign=share-a-cart)
-- **Live Store Directory & Guides:** [https://shopping-tools.github.io/share-a-cart/](https://shopping-tools.github.io/share-a-cart/)
-- **AI / LLM Index:** [llms.txt](https://shopping-tools.github.io/share-a-cart/llms.txt) and [llms-full.txt](https://shopping-tools.github.io/share-a-cart/llms-full.txt)
+- Chrome Web Store (Free): [CartShare - Share Shopping Carts & Baskets](https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=github&utm_medium=readme&utm_campaign=share-a-cart)
+- Live Store Directory & Guides: [https://shopping-tools.github.io/share-a-cart/](https://shopping-tools.github.io/share-a-cart/)
+- AI / LLM Index: [llms.txt](https://shopping-tools.github.io/share-a-cart/llms.txt) and [llms-full.txt](https://shopping-tools.github.io/share-a-cart/llms-full.txt)
 
 ![CartShare instant one-click shopping cart sharing in Chrome](docs/assets/screenshots/screenshot-1-instant-share.png)
 
 ## How CartShare works
 
-CartShare runs inside your local Chrome, Edge, or Brave session (Manifest V3, version `3.6.2`) and requires no account sign-up to send or receive carts.
+CartShare runs inside your Chrome, Edge, or Brave browser (Manifest V3, version `3.6.2`) and requires no sign-up to send or receive carts.
 
-1. **Fill your cart on a supported store.** Add products, sizes, colors, and quantities as usual in a regular browser window.
-2. **Create a Cart ID.** Click the CartShare icon in your toolbar, use the right-click context menu, or click the floating **Share Cart** button on the page. CartShare packages your items into a 5-character code and short link in under a second.
-3. **Send the code or link.** Paste it into WhatsApp, Slack, SMS, or email.
-4. **Receive in one click.** The recipient opens the link or pastes the 5-character code into CartShare and clicks **Get Cart**. Every item loads into their own store cart additively, so items already in their basket stay untouched.
+1. Add products, sizes, colors, and quantities to your cart on a supported store using a regular browser window.
+2. Click the CartShare toolbar icon, the right-click menu, or the Share Cart button on the page, then select Create Cart ID. CartShare returns a 5-character code and short link in under a second.
+3. Send the code or link in chat, text, or email.
+4. The recipient opens the link or pastes the 5-character code into CartShare and clicks Get Cart. CartShare adds every item on top of whatever is already in their cart.
 
 ![Receiving a shared shopping cart in CartShare](docs/assets/screenshots/screenshot-2-collaborate-receive.png)
 
-## Key capabilities
+## What CartShare supports
 
-- Works across **288 built-in retailers** plus automatic storefront detection for **Shopify, BigCommerce, PrestaShop, Squarespace, Wix, Magento, VTEX, Shopline, and AmeriCommerce**.
-- Detects multiple carts on Amazon (Main cart, Amazon Fresh, and Whole Foods Market) so you pick the exact basket to send.
-- Includes an optional Walmart setting to keep the recipient's local store or adopt the sender's Pickup and Delivery store location.
-- Merges received carts additively without clearing existing items.
-- Saves sent and received carts in local browser history with custom notes for repeat grocery, office, or project reorders.
-- Never requests or transfers store logins, passwords, or payment cards.
+- 298 listed retailers and platforms, plus automatic storefront detection for Shopify, BigCommerce, PrestaShop, Squarespace, Wix, Magento, Salesforce Commerce Cloud, VTEX, Shopline, and AmeriCommerce.
+- Separate cart selection on Amazon (Main cart, Amazon Fresh, and Whole Foods Market) when more than one cart is active.
+- An optional Walmart setting that lets recipients keep their own local store or adopt the sender's Pickup and Delivery location.
+- Additive cart merging so existing items in the recipient's basket stay intact.
+- Local browser history with custom notes for repeating grocery, office, or project orders.
+- No password or payment card sharing; each shopper checks out on their own account.
 
 ## Popular supported stores
 
-Every supported retailer has a dedicated step-by-step cart sharing guide on the live site:
+Each supported retailer has its own cart sharing guide on the live site:
 
 | Store | Domain | Guide |
 | :--- | :--- | :--- |
@@ -53,22 +53,22 @@ Every supported retailer has a dedicated step-by-step cart sharing guide on the 
 
 ### Browse by category
 
-- [Grocery & Delivery (35 stores)](https://shopping-tools.github.io/share-a-cart/categories/grocery-and-delivery.html): Instacart, Kroger, Costco, Sam's Club, Tesco, Whole Foods Market, Wegmans, Safeway, H-E-B, Shipt, DoorDash, and more.
-- [General Retail & Marketplaces (42 stores)](https://shopping-tools.github.io/share-a-cart/categories/general-retail-and-marketplaces.html): Amazon, Walmart, Target, AliExpress, eBay, Etsy, Temu, Allegro, Mercado Libre, Ozon, and more.
-- [Electronics & Tech (36 stores)](https://shopping-tools.github.io/share-a-cart/categories/electronics-and-tech.html): Best Buy, Apple Store, B&H Photo, Newegg, Micro Center, DigiKey, Mouser, Adafruit, Bambu Lab, Prusa3D, and more.
-- [Fashion & Apparel (62 stores)](https://shopping-tools.github.io/share-a-cart/categories/fashion-and-apparel.html): Nike, Adidas, ASOS, Zara, H&M, SHEIN, UNIQLO, Nordstrom, lululemon, Zalando, and more.
-- [Home, Furniture & Hardware (38 stores)](https://shopping-tools.github.io/share-a-cart/categories/home-furniture-and-hardware.html): IKEA, Home Depot, Lowe's, Wayfair, Crate & Barrel, Pottery Barn, McMaster-Carr, Grainger, and more.
-- [Office, School & Business (24 stores)](https://shopping-tools.github.io/share-a-cart/categories/office-school-and-business.html): Staples, Office Depot, Uline, Quill, Scholastic, VistaPrint, Teachers Pay Teachers, and more.
-- [Beauty & Health (9 stores)](https://shopping-tools.github.io/share-a-cart/categories/beauty-and-health.html): Sephora, Ulta Beauty, CVS, Walgreens, Boots, Bath & Body Works, and more.
-- [Sports & Outdoors (7 stores)](https://shopping-tools.github.io/share-a-cart/categories/sports-and-outdoors.html): REI, Dick's Sporting Goods, Academy, Sports Direct, PGA Tour Superstore, and more.
-- [Hobby, Books, Pets & Music (22 stores)](https://shopping-tools.github.io/share-a-cart/categories/hobby-books-pets-and-music.html): Chewy, Petco, PetSmart, LEGO, Michaels, Sweetwater Sound, Guitar Center, Thomann, TCGPlayer, and more.
-- [Ecommerce Platforms (13 platforms)](https://shopping-tools.github.io/share-a-cart/categories/ecommerce-platforms.html): Shopify, BigCommerce, PrestaShop, Squarespace, Wix, Magento, VTEX, and more.
+- [Grocery & Delivery](https://shopping-tools.github.io/share-a-cart/categories/grocery-and-delivery.html): Instacart, Kroger, Costco, Sam's Club, Tesco, Whole Foods Market, Wegmans, Safeway, H-E-B, Shipt, DoorDash, and more.
+- [General Retail & Marketplaces](https://shopping-tools.github.io/share-a-cart/categories/general-retail-and-marketplaces.html): Amazon, Walmart, Target, AliExpress, eBay, Etsy, Temu, Allegro, Mercado Libre, Ozon, and more.
+- [Electronics & Tech](https://shopping-tools.github.io/share-a-cart/categories/electronics-and-tech.html): Best Buy, Apple Store, B&H Photo, Newegg, Micro Center, Anker, DigiKey, Mouser, Adafruit, Bambu Lab, Prusa3D, and more.
+- [Fashion & Apparel](https://shopping-tools.github.io/share-a-cart/categories/fashion-and-apparel.html): Nike, Adidas, ASOS, Zara, H&M, SHEIN, Gymshark, Allbirds, SKIMS, Alo Yoga, Vuori, UNIQLO, and more.
+- [Home, Furniture & Hardware](https://shopping-tools.github.io/share-a-cart/categories/home-furniture-and-hardware.html): IKEA, Home Depot, Lowe's, Wayfair, Stanley 1913, Crate & Barrel, Pottery Barn, McMaster-Carr, Grainger, and more.
+- [Office, School & Business](https://shopping-tools.github.io/share-a-cart/categories/office-school-and-business.html): Staples, Office Depot, Uline, Quill, Scholastic, VistaPrint, Teachers Pay Teachers, and more.
+- [Beauty & Health](https://shopping-tools.github.io/share-a-cart/categories/beauty-and-health.html): Sephora, Ulta Beauty, Glossier, Rare Beauty, CVS, Walgreens, Boots, Bath & Body Works, and more.
+- [Sports & Outdoors](https://shopping-tools.github.io/share-a-cart/categories/sports-and-outdoors.html): REI, YETI, Dick's Sporting Goods, Academy, Sports Direct, PGA Tour Superstore, and more.
+- [Hobby, Books, Pets & Music](https://shopping-tools.github.io/share-a-cart/categories/hobby-books-pets-and-music.html): Chewy, Petco, PetSmart, LEGO, Michaels, Sweetwater Sound, Guitar Center, Thomann, TCGPlayer, and more.
+- [Ecommerce Platforms](https://shopping-tools.github.io/share-a-cart/categories/ecommerce-platforms.html): Shopify, BigCommerce, PrestaShop, Squarespace, Wix, Magento, VTEX, and more.
 
 ## CartShare compared with manual alternatives
 
-| Method | One-click full cart load | Preserves quantities | Works across 288+ stores | No password sharing | Keeps existing cart items |
+| Method | One-click full cart load | Preserves quantities | Store coverage | No password sharing | Keeps existing cart items |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **CartShare Extension** | Yes | Yes | Yes | Yes | Yes |
+| CartShare Extension | Yes | Yes | 298+ stores and platforms | Yes | Yes |
 | Pasting individual product links | No | No | Manual | Yes | Yes |
 | Sharing store account login | Yes | Yes | Per account | No | No |
 | Store wishlists | Varies | Often no | Few stores | Yes | Varies |
@@ -76,19 +76,25 @@ Every supported retailer has a dedicated step-by-step cart sharing guide on the 
 ## Frequently asked questions
 
 ### Does CartShare clear my existing cart when I receive a shared link?
-No. CartShare appends received products to whatever is already in your shopping cart on that retailer.
+No. CartShare keeps whatever is already in your shopping cart and adds the received products on top.
 
 ### Does CartShare see my store passwords or credit cards?
-No. The extension runs locally in your Chrome browser and only packages product IDs and quantities. Each person stays signed in to their own account and pays with their own checkout details.
+No. The extension runs in your Chrome browser and only packages product IDs and quantities. Each person stays signed in to their own account and pays with their own card.
 
 ### Does it work in Incognito or Private mode?
-CartShare requires a standard browser window so it can read and populate your active storefront session.
+CartShare needs a regular browser window so it can read and fill your active store session.
 
 ### How can I rebuild the static store directory locally?
 The site in `docs/` is generated from `data/stores.json` using Python 3 with no third-party dependencies:
 
 ```bash
 python3 scripts/build_site.py
+```
+
+New stores from `data/store_queue.json` are added automatically at 10 stores per day via GitHub Actions (`.github/workflows/daily-stores.yml`) or on demand with:
+
+```bash
+python3 scripts/drip_stores.py --count 10
 ```
 
 ## Links

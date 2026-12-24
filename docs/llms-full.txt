@@ -18,7 +18,7 @@ Last updated: 2026-12-24
 - Giant Food (giantfood.com): https://shopping-tools.github.io/share-a-cart/stores/giant.html
 - Grubhub (grubhub.com): https://shopping-tools.github.io/share-a-cart/stores/grubhub.html
 - H-E-B (heb.com): https://shopping-tools.github.io/share-a-cart/stores/heb.html
-- Instacart (instacart.com): https://shopping-tools.github.io/share-a-cart/stores/instacart.html | Note: Great for shared household grocery runs or team office restocks. CartShare packages items and quantities from your active Instacart store cart into one link.
+- Instacart (instacart.com): https://shopping-tools.github.io/share-a-cart/stores/instacart.html | Note: CartShare reads the items and quantities from your active Instacart store cart and turns them into one link for shared household groceries or office restocks.
 - Kroger (kroger.com): https://shopping-tools.github.io/share-a-cart/stores/kroger.html
 - Loblaws (loblaws.ca): https://shopping-tools.github.io/share-a-cart/stores/loblaws.html
 - Meijer (meijer.com): https://shopping-tools.github.io/share-a-cart/stores/meijer.html
@@ -46,7 +46,7 @@ Last updated: 2026-12-24
 
 - AliExpress (aliexpress.com): https://shopping-tools.github.io/share-a-cart/stores/ali.html
 - Allegro (allegro.pl): https://shopping-tools.github.io/share-a-cart/stores/allegro.html
-- Amazon (amazon.com): https://shopping-tools.github.io/share-a-cart/stores/amazon.html | Note: CartShare detects separate Amazon carts automatically, including your main Amazon cart, Amazon Fresh, and Whole Foods Market. When multiple carts are present, you choose which one to package before generating the 5-character code.
+- Amazon (amazon.com): https://shopping-tools.github.io/share-a-cart/stores/amazon.html | Note: CartShare detects separate Amazon carts when you have items in your main cart, Amazon Fresh, or Whole Foods Market. Pick which basket to package before generating the 5-character code.
 - Banggood (banggood.com): https://shopping-tools.github.io/share-a-cart/stores/banggood.html
 - Belk (belk.com): https://shopping-tools.github.io/share-a-cart/stores/belk.html
 - bol.com (bol.com): https://shopping-tools.github.io/share-a-cart/stores/bol.html
@@ -77,13 +77,13 @@ Last updated: 2026-12-24
 - Ozon (ozon.ru): https://shopping-tools.github.io/share-a-cart/stores/ozon.html
 - Shopee (shopee.com): https://shopping-tools.github.io/share-a-cart/stores/shopee.html
 - Snapdeal (snapdeal.com): https://shopping-tools.github.io/share-a-cart/stores/snapdeal.html
-- Target (target.com): https://shopping-tools.github.io/share-a-cart/stores/target.html | Note: Works for shipping, Order Pickup, and Drive Up items placed in your Target.com cart. Recipients keep any existing items already in their Target cart.
+- Target (target.com): https://shopping-tools.github.io/share-a-cart/stores/target.html | Note: CartShare works with shipping, Order Pickup, and Drive Up items in your Target.com cart. Existing items in the recipient's Target cart stay put.
 - Temu (temu.com): https://shopping-tools.github.io/share-a-cart/stores/temu.html
 - Tiki (tiki.vn): https://shopping-tools.github.io/share-a-cart/stores/tiki.html
 - Tmall (tmall.com): https://shopping-tools.github.io/share-a-cart/stores/tmall.html
 - Trendyol (trendyol.com): https://shopping-tools.github.io/share-a-cart/stores/trendyol.html
 - USMALL (usmall.ru): https://shopping-tools.github.io/share-a-cart/stores/usmall.html
-- Walmart (walmart.com): https://shopping-tools.github.io/share-a-cart/stores/walmart.html | Note: CartShare includes an optional Walmart setting in extension options that lets recipients adopt the sender's Walmart store location for Pickup and Delivery orders, or keep their own local store.
+- Walmart (walmart.com): https://shopping-tools.github.io/share-a-cart/stores/walmart.html | Note: CartShare has an optional Walmart setting in extension options that lets recipients adopt the sender's Pickup and Delivery store location or keep their own local store.
 - Wish (wish.com): https://shopping-tools.github.io/share-a-cart/stores/wish.html
 - Woot (woot.com): https://shopping-tools.github.io/share-a-cart/stores/woot.html
 
@@ -95,7 +95,7 @@ Last updated: 2026-12-24
 - Anker (anker.com): https://shopping-tools.github.io/share-a-cart/stores/anker.html
 - Apple Store (apple.com): https://shopping-tools.github.io/share-a-cart/stores/apple.html
 - AutomationDirect (automationdirect.com): https://shopping-tools.github.io/share-a-cart/stores/automationdirect.html
-- B&H Photo (bhphotovideo.com): https://shopping-tools.github.io/share-a-cart/stores/bhphotovideo.html | Note: Popular with photo, video, and audio teams sending camera kits and production gear lists for client or producer checkout.
+- B&H Photo (bhphotovideo.com): https://shopping-tools.github.io/share-a-cart/stores/bhphotovideo.html | Note: Photo, video, and audio crews use CartShare on B&H Photo to send camera kits and production gear lists directly to a client or producer for checkout.
 - Back Market (backmarket.com): https://shopping-tools.github.io/share-a-cart/stores/backmarket.html
 - Bambu Lab (store.bambulab.com): https://shopping-tools.github.io/share-a-cart/stores/bambulab.html
 - Best Buy (bestbuy.com): https://shopping-tools.github.io/share-a-cart/stores/bestbuy.html
@@ -112,12 +112,12 @@ Last updated: 2026-12-24
 - iFixit (ifixit.com): https://shopping-tools.github.io/share-a-cart/stores/ifixit.html
 - LG Electronics (lg.com): https://shopping-tools.github.io/share-a-cart/stores/lg.html
 - Logitech (logitech.com): https://shopping-tools.github.io/share-a-cart/stores/logitech.html
-- Micro Center (microcenter.com): https://shopping-tools.github.io/share-a-cart/stores/microcenter.html | Note: Share complete PC component builds and accessories from Micro Center in one link instead of pasting a dozen individual product pages.
+- Micro Center (microcenter.com): https://shopping-tools.github.io/share-a-cart/stores/microcenter.html | Note: Share a full PC parts build and accessories from Micro Center in one link instead of pasting a dozen separate product pages.
 - Microsoft Store (microsoft.com): https://shopping-tools.github.io/share-a-cart/stores/microsoft.html
 - Monoprice (monoprice.com): https://shopping-tools.github.io/share-a-cart/stores/monoprice.html
 - Mouser (mouser.com): https://shopping-tools.github.io/share-a-cart/stores/mouser.html
 - Newark (newark.com): https://shopping-tools.github.io/share-a-cart/stores/newark.html
-- Newegg (newegg.com): https://shopping-tools.github.io/share-a-cart/stores/newegg.html | Note: Handy for sharing custom PC builds and component lists so friends or clients can load every part into their Newegg cart at once.
+- Newegg (newegg.com): https://shopping-tools.github.io/share-a-cart/stores/newegg.html | Note: Package a custom PC build or component list on Newegg so a friend or client can load every part into their own cart at once.
 - Pax (pax.com): https://shopping-tools.github.io/share-a-cart/stores/pax.html
 - Polaroid (polaroid.com): https://shopping-tools.github.io/share-a-cart/stores/polaroid.html
 - Prusa3D (prusa3d.com): https://shopping-tools.github.io/share-a-cart/stores/prusa.html
@@ -212,14 +212,14 @@ Last updated: 2026-12-24
 - Grainger (grainger.com): https://shopping-tools.github.io/share-a-cart/stores/grainger.html
 - Harbor Freight (harborfreight.com): https://shopping-tools.github.io/share-a-cart/stores/harborfreight.html
 - Hardware World (hardwareworld.com): https://shopping-tools.github.io/share-a-cart/stores/hardwareworld.html
-- Home Depot (homedepot.com): https://shopping-tools.github.io/share-a-cart/stores/homedepot.html | Note: Ideal for contractors, renovations, and DIY material lists. Send a full Home Depot materials cart to a client or project manager for one-click approval.
+- Home Depot (homedepot.com): https://shopping-tools.github.io/share-a-cart/stores/homedepot.html | Note: Contractors and homeowners can package a Home Depot materials cart with exact SKUs and quantities and send one link for approval.
 - Home Improvement Supply (homeimprovementsupply.com): https://shopping-tools.github.io/share-a-cart/stores/homeimprovementsupply.html
 - Houzz (houzz.com): https://shopping-tools.github.io/share-a-cart/stores/houzz.html
-- IKEA (ikea.com): https://shopping-tools.github.io/share-a-cart/stores/ikea.html | Note: Useful for room planning, apartment moves, and interior design proposals. Share multi-item IKEA furniture and hardware lists with exact quantities.
+- IKEA (ikea.com): https://shopping-tools.github.io/share-a-cart/stores/ikea.html | Note: For room plans, apartment moves, or interior layouts, CartShare packages multi-item IKEA furniture and hardware lists with exact quantities intact.
 - KitchenAid (kitchenaid.com): https://shopping-tools.github.io/share-a-cart/stores/kitchenaid.html
 - Kohler (kohler.com): https://shopping-tools.github.io/share-a-cart/stores/kohler.html
 - Leroy Merlin (leroymerlin.fr): https://shopping-tools.github.io/share-a-cart/stores/leroymerlin.html
-- Lowe's (lowes.com): https://shopping-tools.github.io/share-a-cart/stores/lowes.html | Note: Built for contractor material estimates and home project lists. Share exact SKUs and quantities from your Lowe's cart without copying part numbers.
+- Lowe's (lowes.com): https://shopping-tools.github.io/share-a-cart/stores/lowes.html | Note: Send a full Lowe's materials list with exact SKUs and quantities in one link instead of copying part numbers into a spreadsheet.
 - ManoMano (manomano.com): https://shopping-tools.github.io/share-a-cart/stores/manomano.html
 - McMaster (mcmaster.com): https://shopping-tools.github.io/share-a-cart/stores/mcmaster.html
 - Menards (menards.com): https://shopping-tools.github.io/share-a-cart/stores/menards.html
@@ -319,15 +319,15 @@ Last updated: 2026-12-24
 ## Ecommerce Platforms (13)
 
 - AmeriCommerce (americommerce.com): https://shopping-tools.github.io/share-a-cart/stores/americommerce.html
-- BigCommerce (bigcommerce.com): https://shopping-tools.github.io/share-a-cart/stores/bigcommerce.html | Note: CartShare detects BigCommerce storefronts automatically, allowing cart sharing on thousands of independent retail and B2B stores built on BigCommerce.
+- BigCommerce (bigcommerce.com): https://shopping-tools.github.io/share-a-cart/stores/bigcommerce.html | Note: CartShare recognizes BigCommerce storefronts automatically, so you can share carts across independent retail and B2B shops built on BigCommerce.
 - Centra (centra.com): https://shopping-tools.github.io/share-a-cart/stores/centra.html
 - Demandware (salesforce.com/commerce): https://shopping-tools.github.io/share-a-cart/stores/demandware.html
-- Magento (business.adobe.com/products/magento): https://shopping-tools.github.io/share-a-cart/stores/magento.html | Note: CartShare detects Magento and Adobe Commerce storefronts automatically, supporting multi-item cart transfer across compatible stores.
-- PrestaShop (prestashop.com): https://shopping-tools.github.io/share-a-cart/stores/prestashop.html | Note: CartShare supports PrestaShop storefronts automatically, reading item SKUs and quantities directly from the active browser session.
+- Magento (business.adobe.com/products/magento): https://shopping-tools.github.io/share-a-cart/stores/magento.html | Note: CartShare detects Magento and Adobe Commerce storefronts automatically for multi-item cart transfer across compatible shops.
+- PrestaShop (prestashop.com): https://shopping-tools.github.io/share-a-cart/stores/prestashop.html | Note: CartShare recognizes PrestaShop storefronts automatically and reads item SKUs and quantities from your active browser session.
 - Shop by Shopify (shop.app): https://shopping-tools.github.io/share-a-cart/stores/shopapp.html
-- Shopify (shopify.com): https://shopping-tools.github.io/share-a-cart/stores/shopify.html | Note: CartShare detects Shopify storefronts automatically, including custom domains running Shopify Online Store or Shopify GraphQL carts. Any independent brand built on Shopify works without waiting for a store-specific update.
+- Shopify (shopify.com): https://shopping-tools.github.io/share-a-cart/stores/shopify.html | Note: CartShare detects Shopify storefronts automatically, including custom domains on Shopify Online Store and Shopify GraphQL carts. Independent brands running on Shopify work without a store-specific update.
 - Shopline (shopline.com): https://shopping-tools.github.io/share-a-cart/stores/shopline.html
-- Squarespace (squarespace.com): https://shopping-tools.github.io/share-a-cart/stores/squarespace.html | Note: CartShare supports Squarespace Commerce storefronts automatically across custom domains.
+- Squarespace (squarespace.com): https://shopping-tools.github.io/share-a-cart/stores/squarespace.html | Note: CartShare recognizes Squarespace Commerce storefronts automatically across custom domains.
 - VTEX (vtex.com): https://shopping-tools.github.io/share-a-cart/stores/vtex.html
 - Weebly (weebly.com): https://shopping-tools.github.io/share-a-cart/stores/weebly.html
-- Wix (wix.com): https://shopping-tools.github.io/share-a-cart/stores/wix.html | Note: CartShare supports Wix eCommerce storefronts automatically when items are added to the storefront cart.
+- Wix (wix.com): https://shopping-tools.github.io/share-a-cart/stores/wix.html | Note: CartShare detects Wix eCommerce storefronts automatically once items are added to the shop cart.

@@ -40,64 +40,64 @@ STORE_SVG_MAP = {
 
 CATEGORY_USE_CASES: dict[str, list[str]] = {
     "grocery-and-delivery": [
-        "Sending a weekly household grocery cart to a partner or roommate before checkout",
-        "Preparing a shared group meal or office pantry restock for someone else to pay",
-        "Helping parents or relatives load exact brands and quantities into their own delivery account",
-        "Saving recurring grocery orders in local history so you can reload staples later",
+        "Build the weekly grocery list and hand the full cart to your partner or roommate to pay.",
+        "Put together an office pantry order so an operations manager can review quantities and check out.",
+        "Pick exact brands and pack sizes for parents or relatives who order on their own delivery account.",
+        "Pull up a past basket from local cart history when you buy the same staples every week.",
     ],
     "general-retail-and-marketplaces": [
-        "Sending a multi-item gift or household order to a family member without sharing your login",
-        "Sharing a curated product bundle or starter kit with friends, readers, or teammates",
-        "Building an office or event supply basket and handing it to procurement for checkout",
-        "Moving items between two browser profiles or accounts on the same store",
+        "Hand a multi-item household or gift order to someone else in the family without giving out your login.",
+        "Send a starter kit or product bundle in one link instead of pasting ten separate URLs.",
+        "Assemble an office or event supply basket and pass it to procurement for checkout.",
+        "Move a half-finished cart from a work browser profile to your personal account on the same store.",
     ],
     "electronics-and-tech": [
-        "Sharing a complete PC build, camera kit, or studio setup with exact SKUs and quantities",
-        "Submitting hardware and component carts to an IT buyer or finance manager for purchase",
-        "Sending a tested bill of materials for robotics, 3D printing, or electronics projects",
-        "Letting a client review and buy recommended gear directly in their own store account",
+        "Send a full PC build, camera kit, or studio setup with exact part numbers and quantities.",
+        "Pass hardware and component carts to an IT buyer or finance lead who holds the company card.",
+        "Share a tested parts list for 3D printing, robotics, or lab projects so teammates order the right SKUs.",
+        "Let a client review your gear recommendations and buy them directly on their own store account.",
     ],
     "fashion-and-apparel": [
-        "Sending exact sizes, colors, and outfits to a partner or family member before buying",
-        "Sharing stylist recommendations or capsule wardrobe picks as a ready-to-load bag",
-        "Coordinating team uniforms, event attire, or group apparel orders in one link",
-        "Comparing outfit combinations across devices without manually re-adding every item",
+        "Pick out exact sizes and colors for a partner or family member before they place the order.",
+        "Send a full outfit or capsule wardrobe selection as a ready-to-load shopping bag.",
+        "Coordinate team uniforms or event clothing so one person can approve and pay for the whole run.",
+        "Move a saved outfit bag between devices without adding each piece again by hand.",
     ],
     "home-furniture-and-hardware": [
-        "Sharing a room renovation or apartment furnishing list with exact dimensions and quantities",
-        "Sending a contractor materials list to a homeowner or project manager for approval",
-        "Coordinating kitchen, bath, or workshop hardware orders across a team",
-        "Archiving project parts lists in local cart history for repeat jobs",
+        "Share a room furnishing or apartment move list with exact dimensions, finishes, and counts.",
+        "Send a contractor materials cart to a homeowner or project manager for approval before purchase.",
+        "Coordinate kitchen, bath, or workshop hardware orders across a job crew.",
+        "Keep a recurring parts list in local cart history for repeat installations.",
     ],
     "office-school-and-business": [
-        "Preparing classroom, lab, or office supply carts for an administrator to approve and order",
-        "Sharing bulk packaging, print, or promotional orders with teammates for review",
-        "Reusing recurring monthly supply baskets without rebuilding the order from scratch",
-        "Keeping procurement on the company billing account while staff select exact items",
+        "Put together a classroom, lab, or office supply cart for an administrator to approve and buy.",
+        "Have teammates check bulk packaging, print, or event orders before anyone pays.",
+        "Reload a monthly supply basket from local history instead of rebuilding the order from scratch.",
+        "Keep billing on the company account while staff choose the exact items they need.",
     ],
     "beauty-and-health": [
-        "Sharing a skincare routine, makeup kit, or shade selection with exact product variants",
-        "Sending a pharmacy or household essentials basket for a family member to order",
-        "Curating gift bundles so recipients can adjust shades or quantities in their own bag",
-        "Reordering monthly personal care staples from saved cart history",
+        "Share a skincare routine or makeup kit with the exact shades and bottle sizes already chosen.",
+        "Put together a pharmacy or household essentials basket for a family member to order.",
+        "Send a gift selection so the recipient can swap a shade or adjust quantities in their own bag.",
+        "Reorder monthly personal care basics from saved cart history.",
     ],
     "sports-and-outdoors": [
-        "Sharing a camping, hiking, or travel packing list as a ready-to-buy cart",
-        "Sending team gear and sizing selections to a coach, parent, or club treasurer",
-        "Coordinating group trip equipment so nobody buys duplicate items",
-        "Saving seasonal gear setups for future trips or new team members",
+        "Send a camping, hiking, or travel packing list as a cart ready for checkout.",
+        "Pass team gear and sizing picks to a coach, parent, or club treasurer.",
+        "Split group trip equipment in one shared basket so two people do not buy the same stove or tent.",
+        "Save seasonal gear setups in local history for future trips or new club members.",
     ],
     "hobby-books-pets-and-music": [
-        "Sharing a classroom reading list, art supply kit, or craft project cart in one link",
-        "Sending a pet food and supplies basket to a partner or pet sitter",
-        "Sharing a studio recording bundle, instrument rig, or deck list with exact SKUs",
-        "Handing a birthday or party supply cart to another organizer for checkout",
+        "Share a classroom reading list, art kit, or craft supply basket in one link.",
+        "Put together a pet food and supplies cart for a partner or pet sitter to order.",
+        "Send a recording bundle, instrument rig, or card deck list with exact SKUs intact.",
+        "Hand a birthday or party supply cart to another organizer for checkout.",
     ],
     "ecommerce-platforms": [
-        "Sharing carts on independent direct-to-consumer brands running on this platform",
-        "Sending curated client or team orders on niche stores that do not offer native cart links",
-        "Reviewing multi-item B2B or wholesale baskets before checkout without sharing credentials",
-        "Saving custom storefront carts in local browser history for quick reordering",
+        "Share carts on independent direct-to-consumer brands that run on this storefront engine.",
+        "Send client or team orders on niche shops that do not have a built-in share button.",
+        "Review multi-item wholesale or studio baskets before checkout without trading passwords.",
+        "Save storefront carts in local browser history when you reorder from the same independent shop.",
     ],
 }
 
@@ -249,26 +249,26 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
     if is_platform:
         title = f"How to Share a {name} Store Cart in One Click | CartShare"
         description = (
-            f"Share any {name} shopping cart in one click with CartShare. Create a 5-character cart code "
-            f"and load every item into the recipient's browser without sharing passwords."
+            f"Share any {name} shopping cart in one click with CartShare for Chrome. Create a 5-character "
+            f"cart code so the recipient can load every item without sharing passwords."
         )
         h1 = f"Share a {name} store cart"
         definition = (
-            f"CartShare detects storefronts built on {name} ({domain}) and turns your active cart into a "
-            f"5-character code and link. Recipients load every item into their own browser in one click."
+            f"CartShare detects shops running on {name} ({domain}) and turns your active cart into a "
+            f"5-character code and link. The recipient opens that code in Chrome to load the same items."
         )
         store_noun = f"a {name} store"
     else:
         title = f"How to Share a {name} Cart in One Click | CartShare"
         description = (
-            f"Send your full {name} ({domain}) shopping cart with one link using the free CartShare "
-            f"Chrome extension. Preserves quantities, keeps existing cart items, and requires no password sharing."
+            f"Send your {name} ({domain}) shopping cart in one link with CartShare for Chrome. "
+            f"Quantities stay intact, existing cart items stay put, and nobody shares a password."
         )
         h1 = f"Share a {name} cart"
         definition = (
-            f"CartShare reads the items and quantities in your active {name} ({domain}) cart and turns them "
-            f"into a 5-character code and short link. Anyone with CartShare loads the basket into their own "
-            f"{name} account without sharing passwords."
+            f"CartShare reads the items and quantities in your {name} ({domain}) cart and packages them "
+            f"into a 5-character code and short link. Anyone with CartShare can load that basket into "
+            f"their own {name} account without sharing logins."
         )
         store_noun = name
 
@@ -278,9 +278,9 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
     note_text = store.get("note", "")
     if not note_text and platform_adapter:
         note_text = (
-            f"{name} runs on {platform_adapter}, which CartShare detects automatically in Chrome. "
-            f"Add products to your {name} cart, generate a 5-character code, and send it to anyone to load "
-            f"the exact items and quantities into their own session."
+            f"{name} runs on {platform_adapter}, which CartShare recognizes automatically in Chrome. "
+            f"Add products to your {name} cart, generate a 5-character code, and send it so the recipient "
+            f"can load the exact items and quantities into their own session."
         )
 
     note_section = ""
@@ -298,31 +298,29 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
         {
             "q": f"Does {name} let you share a shopping cart directly?",
             "a": (
-                f"Most shoppers on {name} cannot send a live, ready-to-checkout cart link natively without "
-                f"copying product URLs one by one. CartShare adds one-click cart export and import directly "
-                f"inside Chrome for {name} ({domain})."
+                f"On {name}, sending a full cart usually means copying product URLs one by one. "
+                f"CartShare adds one-click cart export and import inside Chrome for {name} ({domain})."
             ),
         },
         {
             "q": f"Will receiving a shared {name} cart delete items already in my cart?",
             "a": (
-                f"No. CartShare merges carts additively. Any items already sitting in your {name} cart stay "
-                f"untouched, and the shared products are added alongside them."
+                f"No. CartShare keeps whatever is already in your {name} cart and adds the shared "
+                f"items on top."
             ),
         },
         {
             "q": f"Do I have to share my {name} password or payment details?",
             "a": (
-                f"No. CartShare runs in your local browser session and only transfers product identifiers and "
-                f"quantities. Each person stays signed in to their own {name} account and checks out with "
-                f"their own payment method."
+                f"No. CartShare runs in your browser and only transfers product IDs and quantities. "
+                f"Each person stays signed in to their own {name} account and pays with their own card."
             ),
         },
         {
             "q": f"Is CartShare free to use on {name}?",
             "a": (
-                f"Yes. CartShare is free to install from the Chrome Web Store with no account sign-up required "
-                f"to create or receive cart links on {name} and {data['totalStores'] - 1} other supported retailers."
+                f"Yes. CartShare is free in the Chrome Web Store and needs no account to create or "
+                f"receive cart links on {name} and {data['totalStores'] - 1} other supported stores."
             ),
         },
     ]
@@ -382,7 +380,7 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
       <div class="hero-slab">
         <div>
           <div class="slab-figure">5 chars</div>
-          <p class="slab-caption">One compact cart code loads every item and quantity into {esc(name)} without sharing logins.</p>
+          <p class="slab-caption">Send one 5-character code so someone else can load the same {esc(name)} items into their own cart.</p>
         </div>
         <div class="slab-media">
           <img src="../assets/screenshots/screenshot-1-instant-share.png" alt="CartShare creating a shareable cart link in Chrome" width="1280" height="800" />
@@ -397,23 +395,23 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
     <div class="container">
       <div class="section-head">
         <h2 id="send-heading">Send a {esc(name)} cart</h2>
-        <p>Install CartShare in Chrome, Edge, or Brave, then package your active basket in three steps.</p>
+        <p>Works in Chrome, Edge, and Brave in a normal browser window (not Incognito mode).</p>
       </div>
       <div class="grid-3">
         <div class="well">
           <span class="well-num">01</span>
           <h3>Fill your {esc(name)} cart</h3>
-          <p>Open {esc(domain)} in a regular browser window, add the items you want to share, and pick the exact sizes and quantities.</p>
+          <p>Open {esc(domain)} in Chrome, add the items you want to send, and pick the right sizes and quantities.</p>
         </div>
         <div class="well">
           <span class="well-num">02</span>
           <h3>Create a cart code</h3>
-          <p>Click the CartShare icon in the toolbar or the on-page Share Cart button and choose Create Cart ID.</p>
+          <p>Click the CartShare icon in the toolbar or the Share Cart button on the page, then select Create Cart ID.</p>
         </div>
         <div class="well">
           <span class="well-num">03</span>
           <h3>Send the link</h3>
-          <p>Copy the 5-character cart code or short link and paste it into Slack, WhatsApp, SMS, or email.</p>
+          <p>Copy the 5-character code or short link and send it in chat, text, or email.</p>
         </div>
       </div>
     </div>
@@ -423,18 +421,18 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
     <div class="container">
       <div class="section-head">
         <h2 id="receive-heading">Receive a {esc(name)} cart</h2>
-        <p>Loading a shared cart never clears existing items already sitting in your {esc(name)} basket.</p>
+        <p>Items already in your {esc(name)} cart stay put when you load a shared code.</p>
       </div>
       <div class="grid-3">
         <div class="well">
           <span class="well-num">01</span>
           <h3>Open CartShare</h3>
-          <p>Install the free CartShare extension from the Chrome Web Store, click its toolbar icon, and choose Receive Cart.</p>
+          <p>Install CartShare from the Chrome Web Store, click its toolbar icon, and select Receive Cart.</p>
         </div>
         <div class="well">
           <span class="well-num">02</span>
           <h3>Enter the cart code</h3>
-          <p>Paste the 5-character code from the sender or open their short link directly, then select Get Cart.</p>
+          <p>Paste the 5-character code from the sender or open their short link, then click Get Cart.</p>
         </div>
         <div class="well">
           <span class="well-num">03</span>
@@ -449,7 +447,7 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
     <div class="container">
       <div class="section-head">
         <h2 id="use-cases-heading">When people share {esc(name)} carts</h2>
-        <p>CartShare works in regular browser windows and keeps local cart history for repeat orders on {esc(store_noun)}.</p>
+        <p>Sent and received {esc(store_noun)} baskets are stored in local browser history for repeat orders.</p>
       </div>
       <ul class="list-clean">
 {use_cases_html}
@@ -461,7 +459,7 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
     <div class="container">
       <div class="section-head">
         <h2 id="faq-heading">{esc(name)} cart sharing FAQ</h2>
-        <p>Answers about additive cart merging, account privacy, and pricing on {esc(domain)}.</p>
+        <p>No account sign-up is needed to create or receive carts on {esc(domain)}.</p>
       </div>
       <div class="faq-list">
 {faq_html}
@@ -473,7 +471,7 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
     <div class="container">
       <div class="section-head">
         <h2 id="related-heading">More {esc(cat_name)} stores</h2>
-        <p>Explore other retailers in {esc(cat_name)} supported by CartShare.</p>
+        <p>CartShare uses the same 5-character code flow across every retailer in {esc(cat_name)}.</p>
       </div>
       <div class="directory-grid">
 {related_html}
@@ -604,7 +602,7 @@ def build_category_page(cat: dict[str, Any], stores: list[dict[str, Any]], data:
     <div class="container">
       <div class="section-head">
         <h2 id="cat-stores-heading">All {esc(cat['name'])} guides</h2>
-        <p>Every retailer below supports additive cart sharing with zero password sharing.</p>
+        <p>Every retailer below keeps existing cart items intact and needs no shared login.</p>
       </div>
       <div class="directory-grid">
 {store_cards}
@@ -819,12 +817,12 @@ def build_home_page(data: dict[str, Any]) -> str:
     <div class="container">
       <div class="section-head">
         <h2 id="screens-heading">How CartShare works in Chrome</h2>
-        <p>Package a cart from your toolbar, side panel, or on-page button, then let anyone load every item additively without sharing logins.</p>
+        <p>Start from the Chrome toolbar, side panel, or the button on the store page. Received items merge on top of your current cart.</p>
       </div>
       <div class="screens-grid">
         <figure class="screen-item">
           <img src="assets/screenshots/screenshot-1-instant-share.png" alt="Generating a 5-character cart code in CartShare" width="1280" height="800" loading="lazy" />
-          <figcaption>Create a 5-character code and short link directly from your active retailer tab.</figcaption>
+          <figcaption>Create a 5-character code and short link directly from your active store tab.</figcaption>
         </figure>
         <figure class="screen-item">
           <img src="assets/screenshots/screenshot-2-collaborate-receive.png" alt="Receiving and merging a shared shopping cart in CartShare" width="1280" height="800" loading="lazy" />
@@ -832,11 +830,11 @@ def build_home_page(data: dict[str, Any]) -> str:
         </figure>
         <figure class="screen-item">
           <img src="assets/screenshots/screenshot-3-inpage-shortcut.png" alt="Floating Share Cart button and Chrome side panel" width="1280" height="800" loading="lazy" />
-          <figcaption>Optional floating Share Cart shortcut and Chrome side panel while browsing supported stores.</figcaption>
+          <figcaption>An optional Share Cart button and Chrome side panel stay available while you shop.</figcaption>
         </figure>
         <figure class="screen-item">
           <img src="assets/screenshots/screenshot-4-history-reorder.png" alt="Local history of sent and received shopping carts" width="1280" height="800" loading="lazy" />
-          <figcaption>Local cart history lets you label baskets and reload recurring orders in one click.</figcaption>
+          <figcaption>Local cart history saves sent and received baskets so you can reload repeat orders later.</figcaption>
         </figure>
       </div>
     </div>
@@ -846,7 +844,7 @@ def build_home_page(data: dict[str, Any]) -> str:
     <div class="container">
       <div class="section-head">
         <h2 id="popular-heading">Popular supported stores</h2>
-        <p>Open any retailer guide for store-specific notes such as Amazon Fresh cart selection or Walmart store location preferences.</p>
+        <p>Some retailers have extra options, such as choosing between Amazon Main, Fresh, and Whole Foods carts or matching a sender's Walmart store location.</p>
       </div>
       <div class="featured-stores">
 {chr(10).join(featured_cards)}
@@ -858,7 +856,7 @@ def build_home_page(data: dict[str, Any]) -> str:
     <div class="container">
       <div class="section-head">
         <h2 id="stores-heading">Find your store</h2>
-        <p>Search all {data['totalStores']} supported stores and ecommerce platforms, or jump straight to a category hub.</p>
+        <p>Filter {data['totalStores']} supported stores and platforms by name, domain, or category.</p>
       </div>
       <div class="filter-bar">
         <input id="storeSearch" class="search-input" type="search" placeholder="Search {data['totalStores']} stores (Amazon, Walmart, IKEA, Shopify)..." aria-label="Search supported stores" />
@@ -886,7 +884,7 @@ def build_home_page(data: dict[str, Any]) -> str:
     <div class="container">
       <div class="section-head">
         <h2 id="compare-heading">CartShare vs manual alternatives</h2>
-        <p>Compare one-click cart transfer with pasting individual product links, sharing logins, or building wishlists.</p>
+        <p>Most retailers still expect you to copy product links one by one or hand over your account password.</p>
       </div>
       <table class="compare-table">
         <thead>
@@ -941,7 +939,7 @@ def build_home_page(data: dict[str, Any]) -> str:
     <div class="container">
       <div class="section-head">
         <h2 id="faq-heading">Frequently asked questions</h2>
-        <p>Direct answers on supported stores, additive cart merging, privacy, and local reorder history.</p>
+        <p>CartShare runs locally in Chrome and works without an account.</p>
       </div>
       <div class="faq-list">
 {faq_html}
@@ -953,7 +951,7 @@ def build_home_page(data: dict[str, Any]) -> str:
     <div class="container close-grid">
       <div class="close-copy">
         <h2 id="install-heading">Install CartShare for Chrome</h2>
-        <p>Free Manifest V3 extension with zero account sign-up. Send and receive shopping carts across {data['totalStores']}+ stores in one click.</p>
+        <p>CartShare is free in the Chrome Web Store, needs no account, and works across {data['totalStores']}+ stores.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="{esc(cws_url)}" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="{esc(data['repoUrl'])}" target="_blank" rel="noopener">View on GitHub</a>
