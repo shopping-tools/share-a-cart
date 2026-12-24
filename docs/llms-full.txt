@@ -1,0 +1,323 @@
+# CartShare Complete Supported Stores Directory
+
+Install CartShare for Chrome: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf
+Total built-in stores and platforms: 288
+Last updated: 2026-12-24
+
+## Grocery & Delivery (35)
+
+- ASDA (asda.com): https://shopping-tools.github.io/share-a-cart/stores/asda.html
+- BJ's (bjs.com): https://shopping-tools.github.io/share-a-cart/stores/bjs.html
+- Costco (costco.com): https://shopping-tools.github.io/share-a-cart/stores/costco.html
+- Domino's (dominos.com): https://shopping-tools.github.io/share-a-cart/stores/dominos.html
+- DoorDash (doordash.com): https://shopping-tools.github.io/share-a-cart/stores/doordash.html
+- Factor (factor75.com): https://shopping-tools.github.io/share-a-cart/stores/factor.html
+- Food Lion (foodlion.com): https://shopping-tools.github.io/share-a-cart/stores/foodlion.html
+- FreshDirect (freshdirect.com): https://shopping-tools.github.io/share-a-cart/stores/freshdirect.html
+- Freshop (freshop.com): https://shopping-tools.github.io/share-a-cart/stores/freshop.html
+- Giant Food (giantfood.com): https://shopping-tools.github.io/share-a-cart/stores/giant.html
+- Grubhub (grubhub.com): https://shopping-tools.github.io/share-a-cart/stores/grubhub.html
+- H-E-B (heb.com): https://shopping-tools.github.io/share-a-cart/stores/heb.html
+- Instacart (instacart.com): https://shopping-tools.github.io/share-a-cart/stores/instacart.html | Note: Great for shared household grocery runs or team office restocks. CartShare packages items and quantities from your active Instacart store cart into one link.
+- Kroger (kroger.com): https://shopping-tools.github.io/share-a-cart/stores/kroger.html
+- Loblaws (loblaws.ca): https://shopping-tools.github.io/share-a-cart/stores/loblaws.html
+- Meijer (meijer.com): https://shopping-tools.github.io/share-a-cart/stores/meijer.html
+- Mercato (mercato.com): https://shopping-tools.github.io/share-a-cart/stores/mercato.html
+- Monoprix (monoprix.fr): https://shopping-tools.github.io/share-a-cart/stores/monoprix.html
+- Noon Minutes (minutes.noon.com): https://shopping-tools.github.io/share-a-cart/stores/noonminutes.html
+- Ocado (ocado.com): https://shopping-tools.github.io/share-a-cart/stores/ocado.html
+- Rosie (shop.rosieapp.com): https://shopping-tools.github.io/share-a-cart/stores/rosie.html
+- Safeway (safeway.com): https://shopping-tools.github.io/share-a-cart/stores/safeway.html
+- Sainsbury's (sainsburys.co.uk): https://shopping-tools.github.io/share-a-cart/stores/sainsburys.html
+- Sam's Club (samsclub.com): https://shopping-tools.github.io/share-a-cart/stores/samsclub.html
+- Shipt (shipt.com): https://shopping-tools.github.io/share-a-cart/stores/shipt.html
+- Stop & Shop (stopandshop.com): https://shopping-tools.github.io/share-a-cart/stores/stopandshop.html
+- Tesco (tesco.com): https://shopping-tools.github.io/share-a-cart/stores/tesco.html
+- Total Wine (totalwine.com): https://shopping-tools.github.io/share-a-cart/stores/totalwine.html
+- Waitrose (waitrose.com): https://shopping-tools.github.io/share-a-cart/stores/waitrose.html
+- Wakefern (shoprite.com): https://shopping-tools.github.io/share-a-cart/stores/wakefern.html
+- WebstaurantStore (webstaurantstore.com): https://shopping-tools.github.io/share-a-cart/stores/webstaurant.html
+- Weee! (weee.com): https://shopping-tools.github.io/share-a-cart/stores/weee.html
+- Wegmans (wegmans.com): https://shopping-tools.github.io/share-a-cart/stores/wegmans.html
+- Whole Foods Market (wholefoodsmarket.com): https://shopping-tools.github.io/share-a-cart/stores/wholefoodsmarket.html
+- Wine.com (wine.com): https://shopping-tools.github.io/share-a-cart/stores/winedotcom.html
+
+## General Retail & Marketplaces (42)
+
+- AliExpress (aliexpress.com): https://shopping-tools.github.io/share-a-cart/stores/ali.html
+- Allegro (allegro.pl): https://shopping-tools.github.io/share-a-cart/stores/allegro.html
+- Amazon (amazon.com): https://shopping-tools.github.io/share-a-cart/stores/amazon.html | Note: CartShare detects separate Amazon carts automatically, including your main Amazon cart, Amazon Fresh, and Whole Foods Market. When multiple carts are present, you choose which one to package before generating the 5-character code.
+- Banggood (banggood.com): https://shopping-tools.github.io/share-a-cart/stores/banggood.html
+- Belk (belk.com): https://shopping-tools.github.io/share-a-cart/stores/belk.html
+- bol.com (bol.com): https://shopping-tools.github.io/share-a-cart/stores/bol.html
+- Catch (catch.com.au): https://shopping-tools.github.io/share-a-cart/stores/catch.html
+- Cdiscount (cdiscount.com): https://shopping-tools.github.io/share-a-cart/stores/cdiscount.html
+- Coupang (coupang.com): https://shopping-tools.github.io/share-a-cart/stores/coupang.html
+- DHGate (dhgate.com): https://shopping-tools.github.io/share-a-cart/stores/dhgate.html
+- Dollar Tree (dollartree.com): https://shopping-tools.github.io/share-a-cart/stores/dollartree.html
+- eBay (ebay.com): https://shopping-tools.github.io/share-a-cart/stores/ebay.html
+- eMAG (emag.ro): https://shopping-tools.github.io/share-a-cart/stores/emag.html
+- Etsy (etsy.com): https://shopping-tools.github.io/share-a-cart/stores/etsy.html
+- Falabella (falabella.com): https://shopping-tools.github.io/share-a-cart/stores/falabella.html
+- Five Below (fivebelow.com): https://shopping-tools.github.io/share-a-cart/stores/fivebelow.html
+- Hepsiburada (hepsiburada.com): https://shopping-tools.github.io/share-a-cart/stores/hepsiburada.html
+- JCPenney (jcpenney.com): https://shopping-tools.github.io/share-a-cart/stores/jcpenney.html
+- Jumia (jumia.com): https://shopping-tools.github.io/share-a-cart/stores/jumia.html
+- Kaufland (kaufland.de): https://shopping-tools.github.io/share-a-cart/stores/kaufland.html
+- Kohl's (kohls.com): https://shopping-tools.github.io/share-a-cart/stores/kohls.html
+- Lazada (lazada.com): https://shopping-tools.github.io/share-a-cart/stores/lazada.html
+- Macy's (macys.com): https://shopping-tools.github.io/share-a-cart/stores/macys.html
+- Marks and Spencer (marksandspencer.com): https://shopping-tools.github.io/share-a-cart/stores/marksandspencer.html
+- Mercado Libre (mercadolibre.com): https://shopping-tools.github.io/share-a-cart/stores/mercadolibre.html
+- Mercari (mercari.com): https://shopping-tools.github.io/share-a-cart/stores/mercari.html
+- N11 (n11.com): https://shopping-tools.github.io/share-a-cart/stores/n11.html
+- Noon (noon.com): https://shopping-tools.github.io/share-a-cart/stores/noon.html
+- Otto (otto.de): https://shopping-tools.github.io/share-a-cart/stores/otto.html
+- Overstock (overstock.com): https://shopping-tools.github.io/share-a-cart/stores/overstock.html
+- Ozon (ozon.ru): https://shopping-tools.github.io/share-a-cart/stores/ozon.html
+- Shopee (shopee.com): https://shopping-tools.github.io/share-a-cart/stores/shopee.html
+- Snapdeal (snapdeal.com): https://shopping-tools.github.io/share-a-cart/stores/snapdeal.html
+- Target (target.com): https://shopping-tools.github.io/share-a-cart/stores/target.html | Note: Works for shipping, Order Pickup, and Drive Up items placed in your Target.com cart. Recipients keep any existing items already in their Target cart.
+- Temu (temu.com): https://shopping-tools.github.io/share-a-cart/stores/temu.html
+- Tiki (tiki.vn): https://shopping-tools.github.io/share-a-cart/stores/tiki.html
+- Tmall (tmall.com): https://shopping-tools.github.io/share-a-cart/stores/tmall.html
+- Trendyol (trendyol.com): https://shopping-tools.github.io/share-a-cart/stores/trendyol.html
+- USMALL (usmall.ru): https://shopping-tools.github.io/share-a-cart/stores/usmall.html
+- Walmart (walmart.com): https://shopping-tools.github.io/share-a-cart/stores/walmart.html | Note: CartShare includes an optional Walmart setting in extension options that lets recipients adopt the sender's Walmart store location for Pickup and Delivery orders, or keep their own local store.
+- Wish (wish.com): https://shopping-tools.github.io/share-a-cart/stores/wish.html
+- Woot (woot.com): https://shopping-tools.github.io/share-a-cart/stores/woot.html
+
+## Electronics & Tech (36)
+
+- Adafruit (adafruit.com): https://shopping-tools.github.io/share-a-cart/stores/adafruit.html
+- Adorama (adorama.com): https://shopping-tools.github.io/share-a-cart/stores/adorama.html
+- AfterShockPC (aftershockpc.com): https://shopping-tools.github.io/share-a-cart/stores/aftershockpc.html
+- Apple Store (apple.com): https://shopping-tools.github.io/share-a-cart/stores/apple.html
+- AutomationDirect (automationdirect.com): https://shopping-tools.github.io/share-a-cart/stores/automationdirect.html
+- B&H Photo (bhphotovideo.com): https://shopping-tools.github.io/share-a-cart/stores/bhphotovideo.html | Note: Popular with photo, video, and audio teams sending camera kits and production gear lists for client or producer checkout.
+- Back Market (backmarket.com): https://shopping-tools.github.io/share-a-cart/stores/backmarket.html
+- Bambu Lab (store.bambulab.com): https://shopping-tools.github.io/share-a-cart/stores/bambulab.html
+- Best Buy (bestbuy.com): https://shopping-tools.github.io/share-a-cart/stores/bestbuy.html
+- Camcor (camcor.com): https://shopping-tools.github.io/share-a-cart/stores/camcor.html
+- Canon USA (usa.canon.com): https://shopping-tools.github.io/share-a-cart/stores/canon.html
+- CDW (cdw.com): https://shopping-tools.github.io/share-a-cart/stores/cdw.html
+- Crutchfield (crutchfield.com): https://shopping-tools.github.io/share-a-cart/stores/crutchfield.html
+- Dell (dell.com): https://shopping-tools.github.io/share-a-cart/stores/dell.html
+- DigiKey (digikey.com): https://shopping-tools.github.io/share-a-cart/stores/digikey.html
+- DJI (store.dji.com): https://shopping-tools.github.io/share-a-cart/stores/dji.html
+- Epson (epson.com): https://shopping-tools.github.io/share-a-cart/stores/epson.html
+- Fnac (fnac.com): https://shopping-tools.github.io/share-a-cart/stores/fnac.html
+- G2A (g2a.com): https://shopping-tools.github.io/share-a-cart/stores/g2a.html
+- iFixit (ifixit.com): https://shopping-tools.github.io/share-a-cart/stores/ifixit.html
+- LG Electronics (lg.com): https://shopping-tools.github.io/share-a-cart/stores/lg.html
+- Logitech (logitech.com): https://shopping-tools.github.io/share-a-cart/stores/logitech.html
+- Micro Center (microcenter.com): https://shopping-tools.github.io/share-a-cart/stores/microcenter.html | Note: Share complete PC component builds and accessories from Micro Center in one link instead of pasting a dozen individual product pages.
+- Microsoft Store (microsoft.com): https://shopping-tools.github.io/share-a-cart/stores/microsoft.html
+- Monoprice (monoprice.com): https://shopping-tools.github.io/share-a-cart/stores/monoprice.html
+- Mouser (mouser.com): https://shopping-tools.github.io/share-a-cart/stores/mouser.html
+- Newark (newark.com): https://shopping-tools.github.io/share-a-cart/stores/newark.html
+- Newegg (newegg.com): https://shopping-tools.github.io/share-a-cart/stores/newegg.html | Note: Handy for sharing custom PC builds and component lists so friends or clients can load every part into their Newegg cart at once.
+- Pax (pax.com): https://shopping-tools.github.io/share-a-cart/stores/pax.html
+- Polaroid (polaroid.com): https://shopping-tools.github.io/share-a-cart/stores/polaroid.html
+- Prusa3D (prusa3d.com): https://shopping-tools.github.io/share-a-cart/stores/prusa.html
+- Razer (razer.com): https://shopping-tools.github.io/share-a-cart/stores/razer.html
+- Ring (ring.com): https://shopping-tools.github.io/share-a-cart/stores/ring.html
+- Robu.in (robu.in): https://shopping-tools.github.io/share-a-cart/stores/robuin.html
+- Steam (store.steampowered.com): https://shopping-tools.github.io/share-a-cart/stores/steam.html
+- Ubiquiti (store.ui.com): https://shopping-tools.github.io/share-a-cart/stores/ubiquiti.html
+
+## Fashion & Apparel (62)
+
+- Abercrombie (abercrombie.com): https://shopping-tools.github.io/share-a-cart/stores/abercrombie.html
+- Adidas (adidas.com): https://shopping-tools.github.io/share-a-cart/stores/adidas.html
+- American Eagle (ae.com): https://shopping-tools.github.io/share-a-cart/stores/ae.html
+- Ann Taylor (anntaylor.com): https://shopping-tools.github.io/share-a-cart/stores/anntaylor.html
+- Aritzia (aritzia.com): https://shopping-tools.github.io/share-a-cart/stores/aritzia.html
+- ASOS (asos.com): https://shopping-tools.github.io/share-a-cart/stores/asos.html
+- boohoo (boohoo.com): https://shopping-tools.github.io/share-a-cart/stores/boohoo.html
+- Carhartt (carhartt.com): https://shopping-tools.github.io/share-a-cart/stores/carhartt.html
+- Carter's (carters.com): https://shopping-tools.github.io/share-a-cart/stores/carters.html
+- Charles Tyrwhitt (charlestyrwhitt.com): https://shopping-tools.github.io/share-a-cart/stores/charlestyrwhitt.html
+- Children's Place (childrensplace.com): https://shopping-tools.github.io/share-a-cart/stores/childrensplace.html
+- Cider (shopcider.com): https://shopping-tools.github.io/share-a-cart/stores/cider.html
+- Converse (converse.com): https://shopping-tools.github.io/share-a-cart/stores/converse.html
+- Cotton On (cottonon.com): https://shopping-tools.github.io/share-a-cart/stores/cottonon.html
+- Depop (depop.com): https://shopping-tools.github.io/share-a-cart/stores/depop.html
+- Designer Brands (dsw.com): https://shopping-tools.github.io/share-a-cart/stores/designerbrands.html
+- Dickies (dickies.com): https://shopping-tools.github.io/share-a-cart/stores/dickies.html
+- Eddie Bauer (eddiebauer.com): https://shopping-tools.github.io/share-a-cart/stores/eddiebauer.html
+- Emmiol (emmiol.com): https://shopping-tools.github.io/share-a-cart/stores/emmiol.html
+- Engelbert Strauss (strauss.com): https://shopping-tools.github.io/share-a-cart/stores/strauss.html
+- Express (express.com): https://shopping-tools.github.io/share-a-cart/stores/express.html
+- Farfetch (farfetch.com): https://shopping-tools.github.io/share-a-cart/stores/farfetch.html
+- Fashion Nova (fashionnova.com): https://shopping-tools.github.io/share-a-cart/stores/fashionnova.html
+- FIGS (wearfigs.com): https://shopping-tools.github.io/share-a-cart/stores/figs.html
+- Foot Locker (footlocker.com): https://shopping-tools.github.io/share-a-cart/stores/footlocker.html
+- Free People (freepeople.com): https://shopping-tools.github.io/share-a-cart/stores/freepeople.html
+- FRYE (thefryecompany.com): https://shopping-tools.github.io/share-a-cart/stores/frye.html
+- GAP (gap.com): https://shopping-tools.github.io/share-a-cart/stores/gap.html
+- H&M (hm.com): https://shopping-tools.github.io/share-a-cart/stores/hm.html
+- Halara (halara.com): https://shopping-tools.github.io/share-a-cart/stores/halara.html
+- Hollister (hollisterco.com): https://shopping-tools.github.io/share-a-cart/stores/hollister.html
+- Hot Topic (hottopic.com): https://shopping-tools.github.io/share-a-cart/stores/hottopic.html
+- J.Crew (jcrew.com): https://shopping-tools.github.io/share-a-cart/stores/jcrew.html
+- Journeys (journeys.com): https://shopping-tools.github.io/share-a-cart/stores/journeys.html
+- Lands' End (landsend.com): https://shopping-tools.github.io/share-a-cart/stores/landsend.html
+- Lifestyle (lifestylestores.com): https://shopping-tools.github.io/share-a-cart/stores/lifestylestores.html
+- lululemon (shop.lululemon.com): https://shopping-tools.github.io/share-a-cart/stores/lululemon.html
+- Lulus (lulus.com): https://shopping-tools.github.io/share-a-cart/stores/lulus.html
+- Myntra (myntra.com): https://shopping-tools.github.io/share-a-cart/stores/myntra.html
+- Next (next.co.uk): https://shopping-tools.github.io/share-a-cart/stores/next.html
+- Nike (nike.com): https://shopping-tools.github.io/share-a-cart/stores/nike.html
+- Nordstrom (nordstrom.com): https://shopping-tools.github.io/share-a-cart/stores/nordstrom.html
+- PrettyLittleThing (prettylittlething.com): https://shopping-tools.github.io/share-a-cart/stores/prettylittlething.html
+- Quince (quince.com): https://shopping-tools.github.io/share-a-cart/stores/quince.html
+- Ralph Lauren (ralphlauren.com): https://shopping-tools.github.io/share-a-cart/stores/ralphlauren.html
+- Revolve (revolve.com): https://shopping-tools.github.io/share-a-cart/stores/revolve.html
+- SHEIN (shein.com): https://shopping-tools.github.io/share-a-cart/stores/shein.html
+- Showpo (showpo.com): https://shopping-tools.github.io/share-a-cart/stores/showpo.html
+- SPANX (spanx.com): https://shopping-tools.github.io/share-a-cart/stores/spanx.html
+- SSENSE (ssense.com): https://shopping-tools.github.io/share-a-cart/stores/ssense.html
+- Talbots (talbots.com): https://shopping-tools.github.io/share-a-cart/stores/talbots.html
+- Under Armour (underarmour.com): https://shopping-tools.github.io/share-a-cart/stores/underarmour.html
+- UNIQLO (uniqlo.com): https://shopping-tools.github.io/share-a-cart/stores/uniqlo.html
+- Vans (vans.com): https://shopping-tools.github.io/share-a-cart/stores/vans.html
+- Victoria's Secret (victoriassecret.com): https://shopping-tools.github.io/share-a-cart/stores/victoriassecret.html
+- Vineyard Vines (vineyardvines.com): https://shopping-tools.github.io/share-a-cart/stores/vineyardvines.html
+- YesStyle (yesstyle.com): https://shopping-tools.github.io/share-a-cart/stores/yesstyle.html
+- YOOX (yoox.com): https://shopping-tools.github.io/share-a-cart/stores/yoox.html
+- Zalando (zalando.com): https://shopping-tools.github.io/share-a-cart/stores/zalando.html
+- Zappos (zappos.com): https://shopping-tools.github.io/share-a-cart/stores/zappos.html
+- Zara (zara.com): https://shopping-tools.github.io/share-a-cart/stores/zara.html
+- Zozo (zozo.jp): https://shopping-tools.github.io/share-a-cart/stores/zozo.html
+
+## Home, Furniture & Hardware (38)
+
+- Ace Hardware (acehardware.com): https://shopping-tools.github.io/share-a-cart/stores/acehardware.html
+- Advance Auto Parts (shop.advanceautoparts.com): https://shopping-tools.github.io/share-a-cart/stores/advanceautoparts.html
+- AutoZone (autozone.com): https://shopping-tools.github.io/share-a-cart/stores/autozone.html
+- Bed Bath & Beyond (bedbathandbeyond.com): https://shopping-tools.github.io/share-a-cart/stores/bedbathandbeyond.html
+- Brady (bradyid.com): https://shopping-tools.github.io/share-a-cart/stores/brady.html
+- Crate & Barrel (crateandbarrel.com): https://shopping-tools.github.io/share-a-cart/stores/crateandbarrel.html
+- Do it Best (doitbest.com): https://shopping-tools.github.io/share-a-cart/stores/doitbest.html
+- Fastenal (fastenal.com): https://shopping-tools.github.io/share-a-cart/stores/fastenal.html
+- FergusonHome (fergusonhome.com): https://shopping-tools.github.io/share-a-cart/stores/build.html
+- Global Industrial (globalindustrial.com): https://shopping-tools.github.io/share-a-cart/stores/globalindustrial.html
+- Grainger (grainger.com): https://shopping-tools.github.io/share-a-cart/stores/grainger.html
+- Harbor Freight (harborfreight.com): https://shopping-tools.github.io/share-a-cart/stores/harborfreight.html
+- Hardware World (hardwareworld.com): https://shopping-tools.github.io/share-a-cart/stores/hardwareworld.html
+- Home Depot (homedepot.com): https://shopping-tools.github.io/share-a-cart/stores/homedepot.html | Note: Ideal for contractors, renovations, and DIY material lists. Send a full Home Depot materials cart to a client or project manager for one-click approval.
+- Home Improvement Supply (homeimprovementsupply.com): https://shopping-tools.github.io/share-a-cart/stores/homeimprovementsupply.html
+- Houzz (houzz.com): https://shopping-tools.github.io/share-a-cart/stores/houzz.html
+- IKEA (ikea.com): https://shopping-tools.github.io/share-a-cart/stores/ikea.html | Note: Useful for room planning, apartment moves, and interior design proposals. Share multi-item IKEA furniture and hardware lists with exact quantities.
+- KitchenAid (kitchenaid.com): https://shopping-tools.github.io/share-a-cart/stores/kitchenaid.html
+- Kohler (kohler.com): https://shopping-tools.github.io/share-a-cart/stores/kohler.html
+- Leroy Merlin (leroymerlin.fr): https://shopping-tools.github.io/share-a-cart/stores/leroymerlin.html
+- Lowe's (lowes.com): https://shopping-tools.github.io/share-a-cart/stores/lowes.html | Note: Built for contractor material estimates and home project lists. Share exact SKUs and quantities from your Lowe's cart without copying part numbers.
+- ManoMano (manomano.com): https://shopping-tools.github.io/share-a-cart/stores/manomano.html
+- McMaster (mcmaster.com): https://shopping-tools.github.io/share-a-cart/stores/mcmaster.html
+- Menards (menards.com): https://shopping-tools.github.io/share-a-cart/stores/menards.html
+- MSC Industrial (mscdirect.com): https://shopping-tools.github.io/share-a-cart/stores/mscdirect.html
+- Pottery Barn (potterybarn.com): https://shopping-tools.github.io/share-a-cart/stores/potterybarn.html
+- Radwell (radwell.com): https://shopping-tools.github.io/share-a-cart/stores/radwell.html
+- Raymour & Flanigan (raymourflanigan.com): https://shopping-tools.github.io/share-a-cart/stores/raymourflanigan.html
+- Screwfix (screwfix.com): https://shopping-tools.github.io/share-a-cart/stores/screwfix.html
+- Summit Racing (summitracing.com): https://shopping-tools.github.io/share-a-cart/stores/summitracing.html
+- SupplyHouse (supplyhouse.com): https://shopping-tools.github.io/share-a-cart/stores/supplyhouse.html
+- Tempur-Pedic (tempurpedic.com): https://shopping-tools.github.io/share-a-cart/stores/tempurpedic.html
+- The Container Store (containerstore.com): https://shopping-tools.github.io/share-a-cart/stores/containerstore.html
+- The Tile Shop (tileshop.com): https://shopping-tools.github.io/share-a-cart/stores/tileshop.html
+- Tractor Supply (tractorsupply.com): https://shopping-tools.github.io/share-a-cart/stores/tractorsupply.html
+- Wayfair (wayfair.com): https://shopping-tools.github.io/share-a-cart/stores/wayfair.html
+- Weber (weber.com): https://shopping-tools.github.io/share-a-cart/stores/weber.html
+- Zoro (zoro.com): https://shopping-tools.github.io/share-a-cart/stores/zoro.html
+
+## Office, School & Business (24)
+
+- 4imprint (4imprint.com): https://shopping-tools.github.io/share-a-cart/stores/4imprint.html
+- Acco Brands (accobrands.com): https://shopping-tools.github.io/share-a-cart/stores/accobrands.html
+- Carolina (carolina.com): https://shopping-tools.github.io/share-a-cart/stores/carolina.html
+- Cascade School Supplies (cascadeschoolsupplies.com): https://shopping-tools.github.io/share-a-cart/stores/cascadeschoolsupplies.html
+- Custom Ink (customink.com): https://shopping-tools.github.io/share-a-cart/stores/customink.html
+- Discount School Supply (discountschoolsupply.com): https://shopping-tools.github.io/share-a-cart/stores/discountschoolsupply.html
+- Flinn Scientific (flinnsci.com): https://shopping-tools.github.io/share-a-cart/stores/flinnsci.html
+- Kaplan Early Learning Company (kaplanco.com): https://shopping-tools.github.io/share-a-cart/stores/kaplanco.html
+- Lakeshore Learning (lakeshorelearning.com): https://shopping-tools.github.io/share-a-cart/stores/lakeshorelearning.html
+- ODP (odpbusiness.com): https://shopping-tools.github.io/share-a-cart/stores/odp.html
+- Office Depot (officedepot.com): https://shopping-tools.github.io/share-a-cart/stores/officedepot.html
+- Office Supply (officesupply.com): https://shopping-tools.github.io/share-a-cart/stores/officesupply.html
+- Quill (quill.com): https://shopping-tools.github.io/share-a-cart/stores/quill.html
+- Really Good Stuff (reallygoodstuff.com): https://shopping-tools.github.io/share-a-cart/stores/reallygoodstuff.html
+- S&S Worldwide (ssww.com): https://shopping-tools.github.io/share-a-cart/stores/ssww.html
+- Scholastic (shop.scholastic.com): https://shopping-tools.github.io/share-a-cart/stores/scholastic.html
+- School Nurse Supply (schoolnursesupplyinc.com): https://shopping-tools.github.io/share-a-cart/stores/schoolnursesupply.html
+- School Specialty (schoolspecialty.com): https://shopping-tools.github.io/share-a-cart/stores/schoolspecialty.html
+- Sigma-Aldrich (sigmaaldrich.com): https://shopping-tools.github.io/share-a-cart/stores/sigmaaldrich.html
+- Staples (staples.com): https://shopping-tools.github.io/share-a-cart/stores/staples.html
+- Teachers Pay Teachers (teacherspayteachers.com): https://shopping-tools.github.io/share-a-cart/stores/tpt.html
+- Uline (uline.com): https://shopping-tools.github.io/share-a-cart/stores/uline.html
+- VistaPrint (vistaprint.com): https://shopping-tools.github.io/share-a-cart/stores/vistaprint.html
+- W.B. Mason (wbmason.com): https://shopping-tools.github.io/share-a-cart/stores/wbmason.html
+
+## Beauty & Health (9)
+
+- Bath & Body Works (bathandbodyworks.com): https://shopping-tools.github.io/share-a-cart/stores/bathbodyworks.html
+- Boots (boots.com): https://shopping-tools.github.io/share-a-cart/stores/boots.html
+- Burt's Bees (burtsbees.com): https://shopping-tools.github.io/share-a-cart/stores/burtsbees.html
+- CVS (cvs.com): https://shopping-tools.github.io/share-a-cart/stores/cvs.html
+- Nykaa (nykaa.com): https://shopping-tools.github.io/share-a-cart/stores/nykaa.html
+- Rite Aid (riteaid.com): https://shopping-tools.github.io/share-a-cart/stores/riteaid.html
+- Sephora (sephora.com): https://shopping-tools.github.io/share-a-cart/stores/sephora.html
+- Ulta Beauty (ulta.com): https://shopping-tools.github.io/share-a-cart/stores/ulta.html
+- Walgreens (walgreens.com): https://shopping-tools.github.io/share-a-cart/stores/walgreens.html
+
+## Sports & Outdoors (7)
+
+- Academy (academy.com): https://shopping-tools.github.io/share-a-cart/stores/academy.html
+- BSN Sports (bsnsports.com): https://shopping-tools.github.io/share-a-cart/stores/bsnsports.html
+- Dick's Sporting Goods (dickssportinggoods.com): https://shopping-tools.github.io/share-a-cart/stores/dicks.html
+- Mizuno (mizunousa.com): https://shopping-tools.github.io/share-a-cart/stores/mizuno.html
+- PGA Tour Superstore (pgatoursuperstore.com): https://shopping-tools.github.io/share-a-cart/stores/pgatoursuperstore.html
+- REI (rei.com): https://shopping-tools.github.io/share-a-cart/stores/rei.html
+- Sports Direct (sportsdirect.com): https://shopping-tools.github.io/share-a-cart/stores/sportsdirect.html
+
+## Hobby, Books, Pets & Music (22)
+
+- AbeBooks (abebooks.com): https://shopping-tools.github.io/share-a-cart/stores/abebooks.html
+- BLICK (dickblick.com): https://shopping-tools.github.io/share-a-cart/stores/dickblick.html
+- Chewy (chewy.com): https://shopping-tools.github.io/share-a-cart/stores/chewy.html
+- Christian Book (christianbook.com): https://shopping-tools.github.io/share-a-cart/stores/christianbook.html
+- eBooks (ebooks.com): https://shopping-tools.github.io/share-a-cart/stores/ebooks.html
+- Guitar Center (guitarcenter.com): https://shopping-tools.github.io/share-a-cart/stores/guitarcenter.html
+- Hobby Lobby (hobbylobby.com): https://shopping-tools.github.io/share-a-cart/stores/hobbylobby.html
+- LEGO (lego.com): https://shopping-tools.github.io/share-a-cart/stores/lego.html
+- Michaels (michaels.com): https://shopping-tools.github.io/share-a-cart/stores/michaels.html
+- Oriental Trading (orientaltrading.com): https://shopping-tools.github.io/share-a-cart/stores/orientaltrading.html
+- Party City (partycity.com): https://shopping-tools.github.io/share-a-cart/stores/partycity.html
+- Petco (petco.com): https://shopping-tools.github.io/share-a-cart/stores/petco.html
+- PetSmart (petsmart.com): https://shopping-tools.github.io/share-a-cart/stores/petsmart.html
+- Reverb (reverb.com): https://shopping-tools.github.io/share-a-cart/stores/reverb.html
+- shopDisney (shopdisney.com): https://shopping-tools.github.io/share-a-cart/stores/disney.html
+- StubHub (stubhub.com): https://shopping-tools.github.io/share-a-cart/stores/stubhub.html
+- Sweetwater Sound (sweetwater.com): https://shopping-tools.github.io/share-a-cart/stores/sweetwater.html
+- TCGPlayer (tcgplayer.com): https://shopping-tools.github.io/share-a-cart/stores/tcgplayer.html
+- Textbooks (textbooks.com): https://shopping-tools.github.io/share-a-cart/stores/textbooks.html
+- Thomann (thomann.de): https://shopping-tools.github.io/share-a-cart/stores/thomann.html
+- ThriftBooks (thriftbooks.com): https://shopping-tools.github.io/share-a-cart/stores/thriftbooks.html
+- West Music (westmusic.com): https://shopping-tools.github.io/share-a-cart/stores/westmusic.html
+
+## Ecommerce Platforms (13)
+
+- AmeriCommerce (americommerce.com): https://shopping-tools.github.io/share-a-cart/stores/americommerce.html
+- BigCommerce (bigcommerce.com): https://shopping-tools.github.io/share-a-cart/stores/bigcommerce.html | Note: CartShare detects BigCommerce storefronts automatically, allowing cart sharing on thousands of independent retail and B2B stores built on BigCommerce.
+- Centra (centra.com): https://shopping-tools.github.io/share-a-cart/stores/centra.html
+- Demandware (salesforce.com/commerce): https://shopping-tools.github.io/share-a-cart/stores/demandware.html
+- Magento (business.adobe.com/products/magento): https://shopping-tools.github.io/share-a-cart/stores/magento.html | Note: CartShare detects Magento and Adobe Commerce storefronts automatically, supporting multi-item cart transfer across compatible stores.
+- PrestaShop (prestashop.com): https://shopping-tools.github.io/share-a-cart/stores/prestashop.html | Note: CartShare supports PrestaShop storefronts automatically, reading item SKUs and quantities directly from the active browser session.
+- Shop by Shopify (shop.app): https://shopping-tools.github.io/share-a-cart/stores/shopapp.html
+- Shopify (shopify.com): https://shopping-tools.github.io/share-a-cart/stores/shopify.html | Note: CartShare detects Shopify storefronts automatically, including custom domains running Shopify Online Store or Shopify GraphQL carts. Any independent brand built on Shopify works without waiting for a store-specific update.
+- Shopline (shopline.com): https://shopping-tools.github.io/share-a-cart/stores/shopline.html
+- Squarespace (squarespace.com): https://shopping-tools.github.io/share-a-cart/stores/squarespace.html | Note: CartShare supports Squarespace Commerce storefronts automatically across custom domains.
+- VTEX (vtex.com): https://shopping-tools.github.io/share-a-cart/stores/vtex.html
+- Weebly (weebly.com): https://shopping-tools.github.io/share-a-cart/stores/weebly.html
+- Wix (wix.com): https://shopping-tools.github.io/share-a-cart/stores/wix.html | Note: CartShare supports Wix eCommerce storefronts automatically when items are added to the storefront cart.

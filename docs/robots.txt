@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shopping-tools.github.io/share-a-cart/sitemap.xml
