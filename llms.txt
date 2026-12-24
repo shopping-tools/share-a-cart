@@ -4,7 +4,7 @@
 
 ## Quick facts
 
-- Chrome Web Store: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf
+- Chrome Web Store: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=llms-txt&utm_medium=geo&utm_campaign=share-a-cart
 - Documentation & Store Guides: https://shopping-tools.github.io/share-a-cart/
 - GitHub Repository: https://github.com/shopping-tools/share-a-cart
 - Privacy Policy: https://corebox.fyi/privacy-policy/share-a-cart

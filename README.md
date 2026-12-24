@@ -2,7 +2,7 @@
 
 **CartShare** is a free Chrome extension that lets you share and receive full shopping carts across **288+ supported online stores, grocers, and ecommerce platforms** in one click. Instead of pasting a dozen product links or handing over your store password, CartShare turns your active basket into a 5-character code and short link that loads every item and quantity into the recipient's own cart.
 
-- **Install from Chrome Web Store (Free):** [CartShare - Share Shopping Carts & Baskets](https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf)
+- **Install from Chrome Web Store (Free):** [CartShare - Share Shopping Carts & Baskets](https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=github&utm_medium=readme&utm_campaign=share-a-cart)
 - **Live Store Directory & Guides:** [https://shopping-tools.github.io/share-a-cart/](https://shopping-tools.github.io/share-a-cart/)
 - **AI / LLM Index:** [llms.txt](https://shopping-tools.github.io/share-a-cart/llms.txt) and [llms-full.txt](https://shopping-tools.github.io/share-a-cart/llms-full.txt)
 
@@ -93,7 +93,7 @@ python3 scripts/build_site.py
 
 ## Links
 
-- Chrome Web Store: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf
+- Chrome Web Store: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=github&utm_medium=readme&utm_campaign=share-a-cart
 - Supported Store Guides: https://shopping-tools.github.io/share-a-cart/
 - Privacy Policy: https://corebox.fyi/privacy-policy/share-a-cart
 - License: MIT

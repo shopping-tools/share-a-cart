@@ -107,6 +107,14 @@ def esc(text: str) -> str:
     return html.escape(text, quote=True)
 
 
+def cws_utm(base_url: str, source: str, medium: str, content: str | None = None) -> str:
+    params = f"utm_source={source}&utm_medium={medium}&utm_campaign=share-a-cart"
+    if content:
+        params += f"&utm_content={content}"
+    sep = "&" if "?" in base_url else "?"
+    return f"{base_url}{sep}{params}"
+
+
 def json_ld(obj: Any) -> str:
     raw = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
     raw = raw.replace("</", "<\\/")
@@ -132,14 +140,14 @@ def render_header(prefix: str, cws_url: str, repo_url: str) -> str:
 </header>"""
 
 
-def render_footer(prefix: str, data: dict[str, Any]) -> str:
+def render_footer(prefix: str, data: dict[str, Any], cws_url: str) -> str:
     return f"""<footer class="site-footer">
   <div class="container footer-inner">
     <div>
       CartShare v{esc(data['extensionVersion'])} guide and supported store directory. Updated {esc(data['lastUpdated'])}.
     </div>
     <div class="footer-links">
-      <a href="{esc(data['chromeWebStoreUrl'])}" target="_blank" rel="noopener">Chrome Web Store</a>
+      <a href="{esc(cws_url)}" target="_blank" rel="noopener">Chrome Web Store</a>
       <a href="{esc(data['repoUrl'])}" target="_blank" rel="noopener">GitHub Repository</a>
       <a href="{prefix}llms.txt">llms.txt</a>
       <a href="{prefix}sitemap.xml">Sitemap</a>
@@ -158,6 +166,7 @@ def render_page(
     body_html: str,
     schemas: list[dict[str, Any]],
     data: dict[str, Any],
+    cws_url: str,
     include_gsc: bool = False,
 ) -> str:
     og_image = f"{data['siteBaseUrl']}/assets/screenshots/screenshot-1-instant-share.png"
@@ -192,13 +201,13 @@ def render_page(
 {schema_tags}
 </head>
 <body>
-{render_header(prefix, data['chromeWebStoreUrl'], data['repoUrl'])}
+{render_header(prefix, cws_url, data['repoUrl'])}
 <main>
   <div class="container">
 {body_html}
   </div>
 </main>
-{render_footer(prefix, data)}
+{render_footer(prefix, data, cws_url)}
 </body>
 </html>
 """
@@ -234,7 +243,7 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
     cat_name = store["categoryName"]
     cat_slug = store["category"]
     is_platform = store["isPlatform"]
-    cws_url = data["chromeWebStoreUrl"]
+    cws_url = cws_utm(data["chromeWebStoreUrl"], "github-pages", "store-page", store["slug"])
     canonical = f"{data['siteBaseUrl']}/stores/{store['slug']}.html"
 
     if is_platform:
@@ -494,11 +503,13 @@ def build_store_page(store: dict[str, Any], data: dict[str, Any], related: list[
         body_html=body_html,
         schemas=schemas,
         data=data,
+        cws_url=cws_url,
     )
 
 
 def build_category_page(cat: dict[str, Any], stores: list[dict[str, Any]], data: dict[str, Any]) -> str:
     canonical = f"{data['siteBaseUrl']}/categories/{cat['slug']}.html"
+    cws_url = cws_utm(data["chromeWebStoreUrl"], "github-pages", "category", cat["slug"])
     title = f"Share Shopping Carts on {cat['name']} Stores ({len(stores)} Supported) | CartShare"
     description = (
         f"Share shopping carts across {len(stores)} {cat['name'].lower()} stores in one click with "
@@ -530,7 +541,7 @@ def build_category_page(cat: dict[str, Any], stores: list[dict[str, Any]], data:
       <h1>{esc(cat['name'])} stores supported by CartShare</h1>
       <p class="lead">{esc(cat['description'])} Pick any retailer below for step-by-step instructions on creating and loading a shared cart with the free CartShare Chrome extension.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="{esc(data['chromeWebStoreUrl'])}" target="_blank" rel="noopener">Install CartShare for Chrome</a>
+        <a class="btn btn-primary" href="{esc(cws_url)}" target="_blank" rel="noopener">Install CartShare for Chrome</a>
         <a class="btn btn-secondary" href="../index.html#stores">View all {data['totalStores']} stores</a>
       </div>
     </section>
@@ -590,12 +601,13 @@ def build_category_page(cat: dict[str, Any], stores: list[dict[str, Any]], data:
         body_html=body_html,
         schemas=schemas,
         data=data,
+        cws_url=cws_url,
     )
 
 
 def build_home_page(data: dict[str, Any]) -> str:
     stores = data["stores"]
-    cws_url = data["chromeWebStoreUrl"]
+    cws_url = cws_utm(data["chromeWebStoreUrl"], "github-pages", "home")
     canonical = f"{data['siteBaseUrl']}/"
 
     title = "CartShare: Share Shopping Carts in One Click Across 288+ Stores"
@@ -900,13 +912,14 @@ def build_home_page(data: dict[str, Any]) -> str:
         body_html=body_html,
         schemas=schemas,
         data=data,
+        cws_url=cws_url,
         include_gsc=True,
     )
 
 
 def build_llms_txt(data: dict[str, Any]) -> tuple[str, str]:
     base = data["siteBaseUrl"]
-    cws = data["chromeWebStoreUrl"]
+    cws = cws_utm(data["chromeWebStoreUrl"], "llms-txt", "geo")
     popular = [s for s in data["stores"] if s["popular"]]
 
     short_lines = [
