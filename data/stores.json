@@ -6,8 +6,8 @@
   "siteBaseUrl": "https://shopping-tools.github.io/share-a-cart",
   "repoUrl": "https://github.com/shopping-tools/share-a-cart",
   "privacyPolicyUrl": "https://corebox.fyi/privacy-policy/share-a-cart",
-  "lastUpdated": "2026-12-24",
-  "totalStores": 298,
+  "lastUpdated": "2026-12-25",
+  "totalStores": 308,
   "categories": [
     {
       "slug": "grocery-and-delivery",
@@ -31,13 +31,13 @@
       "slug": "fashion-and-apparel",
       "name": "Fashion & Apparel",
       "description": "Clothing, footwear, luxury fashion, workwear, and accessories.",
-      "count": 67
+      "count": 71
     },
     {
       "slug": "home-furniture-and-hardware",
       "name": "Home, Furniture & Hardware",
       "description": "Furniture, home improvement, tools, kitchenware, and industrial supplies.",
-      "count": 39
+      "count": 43
     },
     {
       "slug": "office-school-and-business",
@@ -49,13 +49,13 @@
       "slug": "beauty-and-health",
       "name": "Beauty & Health",
       "description": "Skincare, cosmetics, personal care, and pharmacy retailers.",
-      "count": 11
+      "count": 12
     },
     {
       "slug": "sports-and-outdoors",
       "name": "Sports & Outdoors",
       "description": "Athletic equipment, outdoor gear, team sports, and golf stores.",
-      "count": 8
+      "count": 9
     },
     {
       "slug": "hobby-books-pets-and-music",
@@ -493,6 +493,18 @@
       "note": ""
     },
     {
+      "id": "bombas",
+      "slug": "bombas",
+      "name": "Bombas",
+      "domain": "bombas.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "boohoo",
       "slug": "boohoo",
       "name": "boohoo",
@@ -523,6 +535,18 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "brooklinen",
+      "slug": "brooklinen",
+      "name": "Brooklinen",
+      "domain": "brooklinen.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -765,6 +789,18 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "crocs",
+      "slug": "crocs",
+      "name": "Crocs",
+      "domain": "crocs.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
@@ -1043,6 +1079,18 @@
       "note": ""
     },
     {
+      "id": "everlane",
+      "slug": "everlane",
+      "name": "Everlane",
+      "domain": "everlane.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "express",
       "slug": "express",
       "name": "Express",
@@ -1106,6 +1154,18 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "fentybeauty",
+      "slug": "fenty-beauty",
+      "name": "Fenty Beauty",
+      "domain": "fentybeauty.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -1394,6 +1454,18 @@
       "categoryName": "General Retail & Marketplaces",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "hexclad",
+      "slug": "hexclad",
+      "name": "HexClad",
+      "domain": "hexclad.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -1958,6 +2030,18 @@
       "note": ""
     },
     {
+      "id": "newbalance",
+      "slug": "new-balance",
+      "name": "New Balance",
+      "domain": "newbalance.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
+      "note": ""
+    },
+    {
       "id": "newark",
       "slug": "newark",
       "name": "Newark",
@@ -2142,6 +2226,18 @@
       "categoryName": "Hobby, Books, Pets & Music",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "patagonia",
+      "slug": "patagonia",
+      "name": "Patagonia",
+      "domain": "patagonia.com",
+      "category": "sports-and-outdoors",
+      "categoryName": "Sports & Outdoors",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
@@ -2410,6 +2506,18 @@
       "note": ""
     },
     {
+      "id": "ruggable",
+      "slug": "ruggable",
+      "name": "Ruggable",
+      "domain": "ruggable.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "ssww",
       "slug": "ssww",
       "name": "S&S Worldwide",
@@ -2628,6 +2736,18 @@
       "categoryName": "General Retail & Marketplaces",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "solostove",
+      "slug": "solo-stove",
+      "name": "Solo Stove",
+      "domain": "solostove.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
