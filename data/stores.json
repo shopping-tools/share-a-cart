@@ -6,8 +6,8 @@
   "siteBaseUrl": "https://shopping-tools.github.io/share-a-cart",
   "repoUrl": "https://github.com/shopping-tools/share-a-cart",
   "privacyPolicyUrl": "https://corebox.fyi/privacy-policy/share-a-cart",
-  "lastUpdated": "2026-12-25",
-  "totalStores": 308,
+  "lastUpdated": "2026-12-26",
+  "totalStores": 318,
   "categories": [
     {
       "slug": "grocery-and-delivery",
@@ -31,7 +31,7 @@
       "slug": "fashion-and-apparel",
       "name": "Fashion & Apparel",
       "description": "Clothing, footwear, luxury fashion, workwear, and accessories.",
-      "count": 71
+      "count": 79
     },
     {
       "slug": "home-furniture-and-hardware",
@@ -55,7 +55,7 @@
       "slug": "sports-and-outdoors",
       "name": "Sports & Outdoors",
       "description": "Athletic equipment, outdoor gear, team sports, and golf stores.",
-      "count": 9
+      "count": 11
     },
     {
       "slug": "hobby-books-pets-and-music",
@@ -734,6 +734,18 @@
       "categoryName": "Fashion & Apparel",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "columbia",
+      "slug": "columbia",
+      "name": "Columbia",
+      "domain": "columbia.com",
+      "category": "sports-and-outdoors",
+      "categoryName": "Sports & Outdoors",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
@@ -1645,6 +1657,18 @@
       "note": ""
     },
     {
+      "id": "kith",
+      "slug": "kith",
+      "name": "Kith",
+      "domain": "kith.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "kohls",
       "slug": "kohls",
       "name": "Kohl's",
@@ -1730,6 +1754,18 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "levis",
+      "slug": "levi-s",
+      "name": "Levi's",
+      "domain": "levi.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
@@ -2340,6 +2376,18 @@
       "note": ""
     },
     {
+      "id": "puma",
+      "slug": "puma",
+      "name": "Puma",
+      "domain": "us.puma.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
+      "note": ""
+    },
+    {
       "id": "quill",
       "slug": "quill",
       "name": "Quill",
@@ -2503,6 +2551,18 @@
       "categoryName": "Grocery & Delivery",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "rothys",
+      "slug": "rothy-s",
+      "name": "Rothy's",
+      "domain": "rothys.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -2829,6 +2889,18 @@
       "note": ""
     },
     {
+      "id": "stevemadden",
+      "slug": "steve-madden",
+      "name": "Steve Madden",
+      "domain": "stevemadden.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "stopandshop",
       "slug": "stopandshop",
       "name": "Stop & Shop",
@@ -2870,6 +2942,18 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "supreme",
+      "slug": "supreme",
+      "name": "Supreme",
+      "domain": "supreme.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -2983,6 +3067,18 @@
       "note": ""
     },
     {
+      "id": "thenorthface",
+      "slug": "the-north-face",
+      "name": "The North Face",
+      "domain": "thenorthface.com",
+      "category": "sports-and-outdoors",
+      "categoryName": "Sports & Outdoors",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
+      "note": ""
+    },
+    {
       "id": "tileshop",
       "slug": "tileshop",
       "name": "The Tile Shop",
@@ -3024,6 +3120,18 @@
       "categoryName": "General Retail & Marketplaces",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "timberland",
+      "slug": "timberland",
+      "name": "Timberland",
+      "domain": "timberland.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
@@ -3079,6 +3187,18 @@
       "categoryName": "Electronics & Tech",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "ugg",
+      "slug": "ugg",
+      "name": "UGG",
+      "domain": "ugg.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {

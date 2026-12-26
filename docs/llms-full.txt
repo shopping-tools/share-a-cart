@@ -1,8 +1,8 @@
 # CartShare Complete Supported Stores Directory
 
 Install CartShare for Chrome: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=llms-txt&utm_medium=geo&utm_campaign=share-a-cart
-Total supported stores and platforms: 308
-Last updated: 2026-12-25
+Total supported stores and platforms: 318
+Last updated: 2026-12-26
 
 ## Grocery & Delivery (35)
 
@@ -127,7 +127,7 @@ Last updated: 2026-12-25
 - Steam (store.steampowered.com): https://shopping-tools.github.io/share-a-cart/stores/steam.html
 - Ubiquiti (store.ui.com): https://shopping-tools.github.io/share-a-cart/stores/ubiquiti.html
 
-## Fashion & Apparel (71)
+## Fashion & Apparel (79)
 
 - Abercrombie (abercrombie.com): https://shopping-tools.github.io/share-a-cart/stores/abercrombie.html
 - Adidas (adidas.com): https://shopping-tools.github.io/share-a-cart/stores/adidas.html
@@ -169,7 +169,9 @@ Last updated: 2026-12-25
 - Hot Topic (hottopic.com): https://shopping-tools.github.io/share-a-cart/stores/hottopic.html
 - J.Crew (jcrew.com): https://shopping-tools.github.io/share-a-cart/stores/jcrew.html
 - Journeys (journeys.com): https://shopping-tools.github.io/share-a-cart/stores/journeys.html
+- Kith (kith.com): https://shopping-tools.github.io/share-a-cart/stores/kith.html
 - Lands' End (landsend.com): https://shopping-tools.github.io/share-a-cart/stores/landsend.html
+- Levi's (levi.com): https://shopping-tools.github.io/share-a-cart/stores/levi-s.html
 - Lifestyle (lifestylestores.com): https://shopping-tools.github.io/share-a-cart/stores/lifestylestores.html
 - lululemon (shop.lululemon.com): https://shopping-tools.github.io/share-a-cart/stores/lululemon.html
 - Lulus (lulus.com): https://shopping-tools.github.io/share-a-cart/stores/lulus.html
@@ -179,15 +181,21 @@ Last updated: 2026-12-25
 - Nike (nike.com): https://shopping-tools.github.io/share-a-cart/stores/nike.html
 - Nordstrom (nordstrom.com): https://shopping-tools.github.io/share-a-cart/stores/nordstrom.html
 - PrettyLittleThing (prettylittlething.com): https://shopping-tools.github.io/share-a-cart/stores/prettylittlething.html
+- Puma (us.puma.com): https://shopping-tools.github.io/share-a-cart/stores/puma.html
 - Quince (quince.com): https://shopping-tools.github.io/share-a-cart/stores/quince.html
 - Ralph Lauren (ralphlauren.com): https://shopping-tools.github.io/share-a-cart/stores/ralphlauren.html
 - Revolve (revolve.com): https://shopping-tools.github.io/share-a-cart/stores/revolve.html
+- Rothy's (rothys.com): https://shopping-tools.github.io/share-a-cart/stores/rothy-s.html
 - SHEIN (shein.com): https://shopping-tools.github.io/share-a-cart/stores/shein.html
 - Showpo (showpo.com): https://shopping-tools.github.io/share-a-cart/stores/showpo.html
 - SKIMS (skims.com): https://shopping-tools.github.io/share-a-cart/stores/skims.html
 - SPANX (spanx.com): https://shopping-tools.github.io/share-a-cart/stores/spanx.html
 - SSENSE (ssense.com): https://shopping-tools.github.io/share-a-cart/stores/ssense.html
+- Steve Madden (stevemadden.com): https://shopping-tools.github.io/share-a-cart/stores/steve-madden.html
+- Supreme (supreme.com): https://shopping-tools.github.io/share-a-cart/stores/supreme.html
 - Talbots (talbots.com): https://shopping-tools.github.io/share-a-cart/stores/talbots.html
+- Timberland (timberland.com): https://shopping-tools.github.io/share-a-cart/stores/timberland.html
+- UGG (ugg.com): https://shopping-tools.github.io/share-a-cart/stores/ugg.html
 - Under Armour (underarmour.com): https://shopping-tools.github.io/share-a-cart/stores/underarmour.html
 - UNIQLO (uniqlo.com): https://shopping-tools.github.io/share-a-cart/stores/uniqlo.html
 - Vans (vans.com): https://shopping-tools.github.io/share-a-cart/stores/vans.html
@@ -289,16 +297,18 @@ Last updated: 2026-12-25
 - Ulta Beauty (ulta.com): https://shopping-tools.github.io/share-a-cart/stores/ulta.html
 - Walgreens (walgreens.com): https://shopping-tools.github.io/share-a-cart/stores/walgreens.html
 
-## Sports & Outdoors (9)
+## Sports & Outdoors (11)
 
 - Academy (academy.com): https://shopping-tools.github.io/share-a-cart/stores/academy.html
 - BSN Sports (bsnsports.com): https://shopping-tools.github.io/share-a-cart/stores/bsnsports.html
+- Columbia (columbia.com): https://shopping-tools.github.io/share-a-cart/stores/columbia.html
 - Dick's Sporting Goods (dickssportinggoods.com): https://shopping-tools.github.io/share-a-cart/stores/dicks.html
 - Mizuno (mizunousa.com): https://shopping-tools.github.io/share-a-cart/stores/mizuno.html
 - Patagonia (patagonia.com): https://shopping-tools.github.io/share-a-cart/stores/patagonia.html
 - PGA Tour Superstore (pgatoursuperstore.com): https://shopping-tools.github.io/share-a-cart/stores/pgatoursuperstore.html
 - REI (rei.com): https://shopping-tools.github.io/share-a-cart/stores/rei.html
 - Sports Direct (sportsdirect.com): https://shopping-tools.github.io/share-a-cart/stores/sportsdirect.html
+- The North Face (thenorthface.com): https://shopping-tools.github.io/share-a-cart/stores/the-north-face.html
 - YETI (yeti.com): https://shopping-tools.github.io/share-a-cart/stores/yeti.html
 
 ## Hobby, Books, Pets & Music (22)
