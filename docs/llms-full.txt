@@ -1,8 +1,8 @@
 # CartShare Complete Supported Stores Directory
 
 Install CartShare for Chrome: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=llms-txt&utm_medium=geo&utm_campaign=share-a-cart
-Total supported stores and platforms: 318
-Last updated: 2026-12-26
+Total supported stores and platforms: 328
+Last updated: 2026-12-27
 
 ## Grocery & Delivery (35)
 
@@ -282,18 +282,28 @@ Last updated: 2026-12-26
 - VistaPrint (vistaprint.com): https://shopping-tools.github.io/share-a-cart/stores/vistaprint.html
 - W.B. Mason (wbmason.com): https://shopping-tools.github.io/share-a-cart/stores/wbmason.html
 
-## Beauty & Health (12)
+## Beauty & Health (22)
 
 - Bath & Body Works (bathandbodyworks.com): https://shopping-tools.github.io/share-a-cart/stores/bathbodyworks.html
 - Boots (boots.com): https://shopping-tools.github.io/share-a-cart/stores/boots.html
 - Burt's Bees (burtsbees.com): https://shopping-tools.github.io/share-a-cart/stores/burtsbees.html
+- ColourPop (colourpop.com): https://shopping-tools.github.io/share-a-cart/stores/colourpop.html
 - CVS (cvs.com): https://shopping-tools.github.io/share-a-cart/stores/cvs.html
+- Drunk Elephant (drunkelephant.com): https://shopping-tools.github.io/share-a-cart/stores/drunk-elephant.html
 - Fenty Beauty (fentybeauty.com): https://shopping-tools.github.io/share-a-cart/stores/fenty-beauty.html
 - Glossier (glossier.com): https://shopping-tools.github.io/share-a-cart/stores/glossier.html
+- Ilia Beauty (iliabeauty.com): https://shopping-tools.github.io/share-a-cart/stores/ilia-beauty.html
+- Kosas (kosas.com): https://shopping-tools.github.io/share-a-cart/stores/kosas.html
+- Kylie Cosmetics (kyliecosmetics.com): https://shopping-tools.github.io/share-a-cart/stores/kylie-cosmetics.html
+- Merit Beauty (meritbeauty.com): https://shopping-tools.github.io/share-a-cart/stores/merit-beauty.html
 - Nykaa (nykaa.com): https://shopping-tools.github.io/share-a-cart/stores/nykaa.html
 - Rare Beauty (rarebeauty.com): https://shopping-tools.github.io/share-a-cart/stores/rare-beauty.html
+- Rhode (rhodeskin.com): https://shopping-tools.github.io/share-a-cart/stores/rhode.html
 - Rite Aid (riteaid.com): https://shopping-tools.github.io/share-a-cart/stores/riteaid.html
 - Sephora (sephora.com): https://shopping-tools.github.io/share-a-cart/stores/sephora.html
+- Sol de Janeiro (soldejaneiro.com): https://shopping-tools.github.io/share-a-cart/stores/sol-de-janeiro.html
+- Summer Fridays (summerfridays.com): https://shopping-tools.github.io/share-a-cart/stores/summer-fridays.html
+- Tatcha (tatcha.com): https://shopping-tools.github.io/share-a-cart/stores/tatcha.html
 - Ulta Beauty (ulta.com): https://shopping-tools.github.io/share-a-cart/stores/ulta.html
 - Walgreens (walgreens.com): https://shopping-tools.github.io/share-a-cart/stores/walgreens.html
 

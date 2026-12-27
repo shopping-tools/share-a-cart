@@ -6,8 +6,8 @@
   "siteBaseUrl": "https://shopping-tools.github.io/share-a-cart",
   "repoUrl": "https://github.com/shopping-tools/share-a-cart",
   "privacyPolicyUrl": "https://corebox.fyi/privacy-policy/share-a-cart",
-  "lastUpdated": "2026-12-26",
-  "totalStores": 318,
+  "lastUpdated": "2026-12-27",
+  "totalStores": 328,
   "categories": [
     {
       "slug": "grocery-and-delivery",
@@ -49,7 +49,7 @@
       "slug": "beauty-and-health",
       "name": "Beauty & Health",
       "description": "Skincare, cosmetics, personal care, and pharmacy retailers.",
-      "count": 12
+      "count": 22
     },
     {
       "slug": "sports-and-outdoors",
@@ -737,6 +737,18 @@
       "note": ""
     },
     {
+      "id": "colourpop",
+      "slug": "colourpop",
+      "name": "ColourPop",
+      "domain": "colourpop.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "columbia",
       "slug": "columbia",
       "name": "Columbia",
@@ -1000,6 +1012,18 @@
       "categoryName": "Grocery & Delivery",
       "popular": true,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "drunkelephant",
+      "slug": "drunk-elephant",
+      "name": "Drunk Elephant",
+      "domain": "drunkelephant.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -1569,6 +1593,18 @@
       "note": "For room plans, apartment moves, or interior layouts, CartShare packages multi-item IKEA furniture and hardware lists with exact quantities intact."
     },
     {
+      "id": "iliabeauty",
+      "slug": "ilia-beauty",
+      "name": "Ilia Beauty",
+      "domain": "iliabeauty.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "instacart",
       "slug": "instacart",
       "name": "Instacart",
@@ -1691,6 +1727,18 @@
       "note": ""
     },
     {
+      "id": "kosas",
+      "slug": "kosas",
+      "name": "Kosas",
+      "domain": "kosas.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "kroger",
       "slug": "kroger",
       "name": "Kroger",
@@ -1699,6 +1747,18 @@
       "categoryName": "Grocery & Delivery",
       "popular": true,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "kyliecosmetics",
+      "slug": "kylie-cosmetics",
+      "name": "Kylie Cosmetics",
+      "domain": "kyliecosmetics.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -1953,6 +2013,18 @@
       "categoryName": "Grocery & Delivery",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "meritbeauty",
+      "slug": "merit-beauty",
+      "name": "Merit Beauty",
+      "domain": "meritbeauty.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -2510,6 +2582,18 @@
       "note": ""
     },
     {
+      "id": "rhode",
+      "slug": "rhode",
+      "name": "Rhode",
+      "domain": "rhodeskin.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "ring",
       "slug": "ring",
       "name": "Ring",
@@ -2799,6 +2883,18 @@
       "note": ""
     },
     {
+      "id": "soldejaneiro",
+      "slug": "sol-de-janeiro",
+      "name": "Sol de Janeiro",
+      "domain": "soldejaneiro.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "solostove",
       "slug": "solo-stove",
       "name": "Solo Stove",
@@ -2923,6 +3019,18 @@
       "note": ""
     },
     {
+      "id": "summerfridays",
+      "slug": "summer-fridays",
+      "name": "Summer Fridays",
+      "domain": "summerfridays.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "summitracing",
       "slug": "summitracing",
       "name": "Summit Racing",
@@ -2988,6 +3096,18 @@
       "popular": true,
       "isPlatform": false,
       "note": "CartShare works with shipping, Order Pickup, and Drive Up items in your Target.com cart. Existing items in the recipient's Target cart stay put."
+    },
+    {
+      "id": "tatcha",
+      "slug": "tatcha",
+      "name": "Tatcha",
+      "domain": "tatcha.com",
+      "category": "beauty-and-health",
+      "categoryName": "Beauty & Health",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
+      "note": ""
     },
     {
       "id": "tcgplayer",

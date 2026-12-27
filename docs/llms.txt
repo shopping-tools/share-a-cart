@@ -1,6 +1,6 @@
 # CartShare (Share Shopping Carts & Baskets)
 
-> Free Chrome extension (Manifest V3, v3.6.2) that lets shoppers share and receive full shopping carts in one click across 318+ supported online stores, grocers, and ecommerce platforms.
+> Free Chrome extension (Manifest V3, v3.6.2) that lets shoppers share and receive full shopping carts in one click across 328+ supported online stores, grocers, and ecommerce platforms.
 
 ## Quick facts
 
@@ -11,8 +11,8 @@
 - Price: Free ($0, no sign-up required)
 - How it works: Reads active cart items and quantities in Chrome, creates a 5-character cart code and short link, and loads all items additively into the recipient's cart on the same retailer.
 - Security: Runs locally in the browser; never accesses or transfers passwords or payment cards.
-- Supported store guides: 318 retailers plus automatic storefront detection for Shopify, BigCommerce, PrestaShop, Squarespace, Wix, Magento, VTEX, Shopline, and AmeriCommerce.
-- Last updated: 2026-12-26
+- Supported store guides: 328 retailers plus automatic storefront detection for Shopify, BigCommerce, PrestaShop, Squarespace, Wix, Magento, VTEX, Shopline, and AmeriCommerce.
+- Last updated: 2026-12-27
 
 ## Store categories
 
@@ -22,7 +22,7 @@
 - [Fashion & Apparel (79 stores)](https://shopping-tools.github.io/share-a-cart/categories/fashion-and-apparel.html): Clothing, footwear, luxury fashion, workwear, and accessories.
 - [Home, Furniture & Hardware (43 stores)](https://shopping-tools.github.io/share-a-cart/categories/home-furniture-and-hardware.html): Furniture, home improvement, tools, kitchenware, and industrial supplies.
 - [Office, School & Business (24 stores)](https://shopping-tools.github.io/share-a-cart/categories/office-school-and-business.html): Office supplies, classroom materials, lab gear, custom print, and B2B procurement.
-- [Beauty & Health (12 stores)](https://shopping-tools.github.io/share-a-cart/categories/beauty-and-health.html): Skincare, cosmetics, personal care, and pharmacy retailers.
+- [Beauty & Health (22 stores)](https://shopping-tools.github.io/share-a-cart/categories/beauty-and-health.html): Skincare, cosmetics, personal care, and pharmacy retailers.
 - [Sports & Outdoors (11 stores)](https://shopping-tools.github.io/share-a-cart/categories/sports-and-outdoors.html): Athletic equipment, outdoor gear, team sports, and golf stores.
 - [Hobby, Books, Pets & Music (22 stores)](https://shopping-tools.github.io/share-a-cart/categories/hobby-books-pets-and-music.html): Books, crafts, musical instruments, trading cards, toys, and pet supplies.
 - [Ecommerce Platforms (13 stores)](https://shopping-tools.github.io/share-a-cart/categories/ecommerce-platforms.html): Storefront engines supported automatically across thousands of independent shops.
@@ -85,5 +85,5 @@
 
 ## Complete store index
 
-- [All 318 supported stores (plain text)](https://shopping-tools.github.io/share-a-cart/llms-full.txt)
+- [All 328 supported stores (plain text)](https://shopping-tools.github.io/share-a-cart/llms-full.txt)
 - [XML Sitemap](https://shopping-tools.github.io/share-a-cart/sitemap.xml)
