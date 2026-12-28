@@ -6,8 +6,8 @@
   "siteBaseUrl": "https://shopping-tools.github.io/share-a-cart",
   "repoUrl": "https://github.com/shopping-tools/share-a-cart",
   "privacyPolicyUrl": "https://corebox.fyi/privacy-policy/share-a-cart",
-  "lastUpdated": "2026-12-27",
-  "totalStores": 328,
+  "lastUpdated": "2026-12-28",
+  "totalStores": 338,
   "categories": [
     {
       "slug": "grocery-and-delivery",
@@ -37,7 +37,7 @@
       "slug": "home-furniture-and-hardware",
       "name": "Home, Furniture & Hardware",
       "description": "Furniture, home improvement, tools, kitchenware, and industrial supplies.",
-      "count": 43
+      "count": 53
     },
     {
       "slug": "office-school-and-business",
@@ -493,6 +493,18 @@
       "note": ""
     },
     {
+      "id": "bollbranch",
+      "slug": "boll-branch",
+      "name": "Boll & Branch",
+      "domain": "bollandbranch.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "bombas",
       "slug": "bombas",
       "name": "Bombas",
@@ -535,6 +547,18 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "breville",
+      "slug": "breville",
+      "name": "Breville",
+      "domain": "breville.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
@@ -594,6 +618,18 @@
       "note": ""
     },
     {
+      "id": "caraway",
+      "slug": "caraway",
+      "name": "Caraway",
+      "domain": "carawayhome.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "carhartt",
       "slug": "carhartt",
       "name": "Carhartt",
@@ -635,6 +671,18 @@
       "categoryName": "Office, School & Business",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "casper",
+      "slug": "casper",
+      "name": "Casper",
+      "domain": "casper.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -2194,6 +2242,18 @@
       "note": ""
     },
     {
+      "id": "ninjakitchen",
+      "slug": "ninja-kitchen",
+      "name": "Ninja Kitchen",
+      "domain": "ninjakitchen.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
+      "note": ""
+    },
+    {
       "id": "noon",
       "slug": "noon",
       "name": "Noon",
@@ -2282,6 +2342,18 @@
       "note": ""
     },
     {
+      "id": "ooni",
+      "slug": "ooni",
+      "name": "Ooni",
+      "domain": "ooni.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "orientaltrading",
       "slug": "orientaltrading",
       "name": "Oriental Trading",
@@ -2304,6 +2376,18 @@
       "note": ""
     },
     {
+      "id": "ourplace",
+      "slug": "our-place",
+      "name": "Our Place",
+      "domain": "fromourplace.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "overstock",
       "slug": "overstock",
       "name": "Overstock",
@@ -2323,6 +2407,18 @@
       "categoryName": "General Retail & Marketplaces",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "parachutehome",
+      "slug": "parachute-home",
+      "name": "Parachute Home",
+      "domain": "parachutehome.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -2457,6 +2553,18 @@
       "popular": true,
       "isPlatform": false,
       "platformAdapter": "Salesforce Commerce Cloud",
+      "note": ""
+    },
+    {
+      "id": "purple",
+      "slug": "purple",
+      "name": "Purple",
+      "domain": "purple.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -3285,6 +3393,18 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "traeger",
+      "slug": "traeger",
+      "name": "Traeger",
+      "domain": "traeger.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {

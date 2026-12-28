@@ -1,8 +1,8 @@
 # CartShare Complete Supported Stores Directory
 
 Install CartShare for Chrome: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=llms-txt&utm_medium=geo&utm_campaign=share-a-cart
-Total supported stores and platforms: 328
-Last updated: 2026-12-27
+Total supported stores and platforms: 338
+Last updated: 2026-12-28
 
 ## Grocery & Delivery (35)
 
@@ -209,14 +209,18 @@ Last updated: 2026-12-27
 - Zara (zara.com): https://shopping-tools.github.io/share-a-cart/stores/zara.html
 - Zozo (zozo.jp): https://shopping-tools.github.io/share-a-cart/stores/zozo.html
 
-## Home, Furniture & Hardware (43)
+## Home, Furniture & Hardware (53)
 
 - Ace Hardware (acehardware.com): https://shopping-tools.github.io/share-a-cart/stores/acehardware.html
 - Advance Auto Parts (shop.advanceautoparts.com): https://shopping-tools.github.io/share-a-cart/stores/advanceautoparts.html
 - AutoZone (autozone.com): https://shopping-tools.github.io/share-a-cart/stores/autozone.html
 - Bed Bath & Beyond (bedbathandbeyond.com): https://shopping-tools.github.io/share-a-cart/stores/bedbathandbeyond.html
+- Boll & Branch (bollandbranch.com): https://shopping-tools.github.io/share-a-cart/stores/boll-branch.html
 - Brady (bradyid.com): https://shopping-tools.github.io/share-a-cart/stores/brady.html
+- Breville (breville.com): https://shopping-tools.github.io/share-a-cart/stores/breville.html
 - Brooklinen (brooklinen.com): https://shopping-tools.github.io/share-a-cart/stores/brooklinen.html
+- Caraway (carawayhome.com): https://shopping-tools.github.io/share-a-cart/stores/caraway.html
+- Casper (casper.com): https://shopping-tools.github.io/share-a-cart/stores/casper.html
 - Crate & Barrel (crateandbarrel.com): https://shopping-tools.github.io/share-a-cart/stores/crateandbarrel.html
 - Do it Best (doitbest.com): https://shopping-tools.github.io/share-a-cart/stores/doitbest.html
 - Fastenal (fastenal.com): https://shopping-tools.github.io/share-a-cart/stores/fastenal.html
@@ -238,7 +242,12 @@ Last updated: 2026-12-27
 - McMaster (mcmaster.com): https://shopping-tools.github.io/share-a-cart/stores/mcmaster.html
 - Menards (menards.com): https://shopping-tools.github.io/share-a-cart/stores/menards.html
 - MSC Industrial (mscdirect.com): https://shopping-tools.github.io/share-a-cart/stores/mscdirect.html
+- Ninja Kitchen (ninjakitchen.com): https://shopping-tools.github.io/share-a-cart/stores/ninja-kitchen.html
+- Ooni (ooni.com): https://shopping-tools.github.io/share-a-cart/stores/ooni.html
+- Our Place (fromourplace.com): https://shopping-tools.github.io/share-a-cart/stores/our-place.html
+- Parachute Home (parachutehome.com): https://shopping-tools.github.io/share-a-cart/stores/parachute-home.html
 - Pottery Barn (potterybarn.com): https://shopping-tools.github.io/share-a-cart/stores/potterybarn.html
+- Purple (purple.com): https://shopping-tools.github.io/share-a-cart/stores/purple.html
 - Radwell (radwell.com): https://shopping-tools.github.io/share-a-cart/stores/radwell.html
 - Raymour & Flanigan (raymourflanigan.com): https://shopping-tools.github.io/share-a-cart/stores/raymourflanigan.html
 - Ruggable (ruggable.com): https://shopping-tools.github.io/share-a-cart/stores/ruggable.html
@@ -251,6 +260,7 @@ Last updated: 2026-12-27
 - The Container Store (containerstore.com): https://shopping-tools.github.io/share-a-cart/stores/containerstore.html
 - The Tile Shop (tileshop.com): https://shopping-tools.github.io/share-a-cart/stores/tileshop.html
 - Tractor Supply (tractorsupply.com): https://shopping-tools.github.io/share-a-cart/stores/tractorsupply.html
+- Traeger (traeger.com): https://shopping-tools.github.io/share-a-cart/stores/traeger.html
 - Wayfair (wayfair.com): https://shopping-tools.github.io/share-a-cart/stores/wayfair.html
 - Weber (weber.com): https://shopping-tools.github.io/share-a-cart/stores/weber.html
 - Zoro (zoro.com): https://shopping-tools.github.io/share-a-cart/stores/zoro.html
