@@ -6,8 +6,8 @@
   "siteBaseUrl": "https://shopping-tools.github.io/share-a-cart",
   "repoUrl": "https://github.com/shopping-tools/share-a-cart",
   "privacyPolicyUrl": "https://corebox.fyi/privacy-policy/share-a-cart",
-  "lastUpdated": "2026-12-28",
-  "totalStores": 338,
+  "lastUpdated": "2026-12-29",
+  "totalStores": 348,
   "categories": [
     {
       "slug": "grocery-and-delivery",
@@ -25,7 +25,7 @@
       "slug": "electronics-and-tech",
       "name": "Electronics & Tech",
       "description": "Computers, cameras, components, audio gear, 3D printers, and smart home stores.",
-      "count": 37
+      "count": 38
     },
     {
       "slug": "fashion-and-apparel",
@@ -37,7 +37,7 @@
       "slug": "home-furniture-and-hardware",
       "name": "Home, Furniture & Hardware",
       "description": "Furniture, home improvement, tools, kitchenware, and industrial supplies.",
-      "count": 53
+      "count": 61
     },
     {
       "slug": "office-school-and-business",
@@ -55,7 +55,7 @@
       "slug": "sports-and-outdoors",
       "name": "Sports & Outdoors",
       "description": "Athletic equipment, outdoor gear, team sports, and golf stores.",
-      "count": 11
+      "count": 12
     },
     {
       "slug": "hobby-books-pets-and-music",
@@ -585,6 +585,18 @@
       "note": ""
     },
     {
+      "id": "burrow",
+      "slug": "burrow",
+      "name": "Burrow",
+      "domain": "burrow.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "burtsbees",
       "slug": "burtsbees",
       "name": "Burt's Bees",
@@ -694,6 +706,18 @@
       "categoryName": "General Retail & Marketplaces",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "cb2",
+      "slug": "cb2",
+      "name": "CB2",
+      "domain": "cb2.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
@@ -1075,6 +1099,18 @@
       "note": ""
     },
     {
+      "id": "dyson",
+      "slug": "dyson",
+      "name": "Dyson",
+      "domain": "dyson.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
+      "note": ""
+    },
+    {
       "id": "ebay",
       "slug": "ebay",
       "name": "eBay",
@@ -1238,6 +1274,18 @@
       "categoryName": "Home, Furniture & Hardware",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "fellow",
+      "slug": "fellow",
+      "name": "Fellow",
+      "domain": "fellowproducts.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -1619,6 +1667,18 @@
       "note": ""
     },
     {
+      "id": "hydroflask",
+      "slug": "hydro-flask",
+      "name": "Hydro Flask",
+      "domain": "hydroflask.com",
+      "category": "sports-and-outdoors",
+      "categoryName": "Sports & Outdoors",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Magento",
+      "note": ""
+    },
+    {
       "id": "ifixit",
       "slug": "ifixit",
       "name": "iFixit",
@@ -1694,6 +1754,18 @@
       "categoryName": "Fashion & Apparel",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "joybird",
+      "slug": "joybird",
+      "name": "Joybird",
+      "domain": "joybird.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -2869,6 +2941,18 @@
       "note": ""
     },
     {
+      "id": "sharkclean",
+      "slug": "shark-clean",
+      "name": "Shark Clean",
+      "domain": "sharkclean.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
+      "note": ""
+    },
+    {
       "id": "shein",
       "slug": "shein",
       "name": "SHEIN",
@@ -2965,6 +3049,18 @@
       "categoryName": "Office, School & Business",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "simplehuman",
+      "slug": "simplehuman",
+      "name": "Simplehuman",
+      "domain": "simplehuman.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {
@@ -3685,6 +3781,18 @@
       "note": ""
     },
     {
+      "id": "westelm",
+      "slug": "west-elm",
+      "name": "West Elm",
+      "domain": "westelm.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
+      "note": ""
+    },
+    {
       "id": "westmusic",
       "slug": "westmusic",
       "name": "West Music",
@@ -3704,6 +3812,18 @@
       "categoryName": "Grocery & Delivery",
       "popular": true,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "williamssonoma",
+      "slug": "williams-sonoma",
+      "name": "Williams Sonoma",
+      "domain": "williams-sonoma.com",
+      "category": "home-furniture-and-hardware",
+      "categoryName": "Home, Furniture & Hardware",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {

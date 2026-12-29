@@ -1,8 +1,8 @@
 # CartShare Complete Supported Stores Directory
 
 Install CartShare for Chrome: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=llms-txt&utm_medium=geo&utm_campaign=share-a-cart
-Total supported stores and platforms: 338
-Last updated: 2026-12-28
+Total supported stores and platforms: 348
+Last updated: 2026-12-29
 
 ## Grocery & Delivery (35)
 
@@ -87,7 +87,7 @@ Last updated: 2026-12-28
 - Wish (wish.com): https://shopping-tools.github.io/share-a-cart/stores/wish.html
 - Woot (woot.com): https://shopping-tools.github.io/share-a-cart/stores/woot.html
 
-## Electronics & Tech (37)
+## Electronics & Tech (38)
 
 - Adafruit (adafruit.com): https://shopping-tools.github.io/share-a-cart/stores/adafruit.html
 - Adorama (adorama.com): https://shopping-tools.github.io/share-a-cart/stores/adorama.html
@@ -106,6 +106,7 @@ Last updated: 2026-12-28
 - Dell (dell.com): https://shopping-tools.github.io/share-a-cart/stores/dell.html
 - DigiKey (digikey.com): https://shopping-tools.github.io/share-a-cart/stores/digikey.html
 - DJI (store.dji.com): https://shopping-tools.github.io/share-a-cart/stores/dji.html
+- Dyson (dyson.com): https://shopping-tools.github.io/share-a-cart/stores/dyson.html
 - Epson (epson.com): https://shopping-tools.github.io/share-a-cart/stores/epson.html
 - Fnac (fnac.com): https://shopping-tools.github.io/share-a-cart/stores/fnac.html
 - G2A (g2a.com): https://shopping-tools.github.io/share-a-cart/stores/g2a.html
@@ -209,7 +210,7 @@ Last updated: 2026-12-28
 - Zara (zara.com): https://shopping-tools.github.io/share-a-cart/stores/zara.html
 - Zozo (zozo.jp): https://shopping-tools.github.io/share-a-cart/stores/zozo.html
 
-## Home, Furniture & Hardware (53)
+## Home, Furniture & Hardware (61)
 
 - Ace Hardware (acehardware.com): https://shopping-tools.github.io/share-a-cart/stores/acehardware.html
 - Advance Auto Parts (shop.advanceautoparts.com): https://shopping-tools.github.io/share-a-cart/stores/advanceautoparts.html
@@ -219,11 +220,14 @@ Last updated: 2026-12-28
 - Brady (bradyid.com): https://shopping-tools.github.io/share-a-cart/stores/brady.html
 - Breville (breville.com): https://shopping-tools.github.io/share-a-cart/stores/breville.html
 - Brooklinen (brooklinen.com): https://shopping-tools.github.io/share-a-cart/stores/brooklinen.html
+- Burrow (burrow.com): https://shopping-tools.github.io/share-a-cart/stores/burrow.html
 - Caraway (carawayhome.com): https://shopping-tools.github.io/share-a-cart/stores/caraway.html
 - Casper (casper.com): https://shopping-tools.github.io/share-a-cart/stores/casper.html
+- CB2 (cb2.com): https://shopping-tools.github.io/share-a-cart/stores/cb2.html
 - Crate & Barrel (crateandbarrel.com): https://shopping-tools.github.io/share-a-cart/stores/crateandbarrel.html
 - Do it Best (doitbest.com): https://shopping-tools.github.io/share-a-cart/stores/doitbest.html
 - Fastenal (fastenal.com): https://shopping-tools.github.io/share-a-cart/stores/fastenal.html
+- Fellow (fellowproducts.com): https://shopping-tools.github.io/share-a-cart/stores/fellow.html
 - FergusonHome (fergusonhome.com): https://shopping-tools.github.io/share-a-cart/stores/build.html
 - Global Industrial (globalindustrial.com): https://shopping-tools.github.io/share-a-cart/stores/globalindustrial.html
 - Grainger (grainger.com): https://shopping-tools.github.io/share-a-cart/stores/grainger.html
@@ -234,6 +238,7 @@ Last updated: 2026-12-28
 - Home Improvement Supply (homeimprovementsupply.com): https://shopping-tools.github.io/share-a-cart/stores/homeimprovementsupply.html
 - Houzz (houzz.com): https://shopping-tools.github.io/share-a-cart/stores/houzz.html
 - IKEA (ikea.com): https://shopping-tools.github.io/share-a-cart/stores/ikea.html | Note: For room plans, apartment moves, or interior layouts, CartShare packages multi-item IKEA furniture and hardware lists with exact quantities intact.
+- Joybird (joybird.com): https://shopping-tools.github.io/share-a-cart/stores/joybird.html
 - KitchenAid (kitchenaid.com): https://shopping-tools.github.io/share-a-cart/stores/kitchenaid.html
 - Kohler (kohler.com): https://shopping-tools.github.io/share-a-cart/stores/kohler.html
 - Leroy Merlin (leroymerlin.fr): https://shopping-tools.github.io/share-a-cart/stores/leroymerlin.html
@@ -252,6 +257,8 @@ Last updated: 2026-12-28
 - Raymour & Flanigan (raymourflanigan.com): https://shopping-tools.github.io/share-a-cart/stores/raymourflanigan.html
 - Ruggable (ruggable.com): https://shopping-tools.github.io/share-a-cart/stores/ruggable.html
 - Screwfix (screwfix.com): https://shopping-tools.github.io/share-a-cart/stores/screwfix.html
+- Shark Clean (sharkclean.com): https://shopping-tools.github.io/share-a-cart/stores/shark-clean.html
+- Simplehuman (simplehuman.com): https://shopping-tools.github.io/share-a-cart/stores/simplehuman.html
 - Solo Stove (solostove.com): https://shopping-tools.github.io/share-a-cart/stores/solo-stove.html
 - Stanley 1913 (stanley1913.com): https://shopping-tools.github.io/share-a-cart/stores/stanley-1913.html
 - Summit Racing (summitracing.com): https://shopping-tools.github.io/share-a-cart/stores/summitracing.html
@@ -263,6 +270,8 @@ Last updated: 2026-12-28
 - Traeger (traeger.com): https://shopping-tools.github.io/share-a-cart/stores/traeger.html
 - Wayfair (wayfair.com): https://shopping-tools.github.io/share-a-cart/stores/wayfair.html
 - Weber (weber.com): https://shopping-tools.github.io/share-a-cart/stores/weber.html
+- West Elm (westelm.com): https://shopping-tools.github.io/share-a-cart/stores/west-elm.html
+- Williams Sonoma (williams-sonoma.com): https://shopping-tools.github.io/share-a-cart/stores/williams-sonoma.html
 - Zoro (zoro.com): https://shopping-tools.github.io/share-a-cart/stores/zoro.html
 
 ## Office, School & Business (24)
@@ -317,12 +326,13 @@ Last updated: 2026-12-28
 - Ulta Beauty (ulta.com): https://shopping-tools.github.io/share-a-cart/stores/ulta.html
 - Walgreens (walgreens.com): https://shopping-tools.github.io/share-a-cart/stores/walgreens.html
 
-## Sports & Outdoors (11)
+## Sports & Outdoors (12)
 
 - Academy (academy.com): https://shopping-tools.github.io/share-a-cart/stores/academy.html
 - BSN Sports (bsnsports.com): https://shopping-tools.github.io/share-a-cart/stores/bsnsports.html
 - Columbia (columbia.com): https://shopping-tools.github.io/share-a-cart/stores/columbia.html
 - Dick's Sporting Goods (dickssportinggoods.com): https://shopping-tools.github.io/share-a-cart/stores/dicks.html
+- Hydro Flask (hydroflask.com): https://shopping-tools.github.io/share-a-cart/stores/hydro-flask.html
 - Mizuno (mizunousa.com): https://shopping-tools.github.io/share-a-cart/stores/mizuno.html
 - Patagonia (patagonia.com): https://shopping-tools.github.io/share-a-cart/stores/patagonia.html
 - PGA Tour Superstore (pgatoursuperstore.com): https://shopping-tools.github.io/share-a-cart/stores/pgatoursuperstore.html
