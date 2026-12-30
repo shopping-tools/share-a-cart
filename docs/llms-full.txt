@@ -1,8 +1,8 @@
 # CartShare Complete Supported Stores Directory
 
 Install CartShare for Chrome: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=llms-txt&utm_medium=geo&utm_campaign=share-a-cart
-Total supported stores and platforms: 348
-Last updated: 2026-12-29
+Total supported stores and platforms: 358
+Last updated: 2026-12-30
 
 ## Grocery & Delivery (35)
 
@@ -87,7 +87,7 @@ Last updated: 2026-12-29
 - Wish (wish.com): https://shopping-tools.github.io/share-a-cart/stores/wish.html
 - Woot (woot.com): https://shopping-tools.github.io/share-a-cart/stores/woot.html
 
-## Electronics & Tech (38)
+## Electronics & Tech (48)
 
 - Adafruit (adafruit.com): https://shopping-tools.github.io/share-a-cart/stores/adafruit.html
 - Adorama (adorama.com): https://shopping-tools.github.io/share-a-cart/stores/adorama.html
@@ -101,8 +101,11 @@ Last updated: 2026-12-29
 - Best Buy (bestbuy.com): https://shopping-tools.github.io/share-a-cart/stores/bestbuy.html
 - Camcor (camcor.com): https://shopping-tools.github.io/share-a-cart/stores/camcor.html
 - Canon USA (usa.canon.com): https://shopping-tools.github.io/share-a-cart/stores/canon.html
+- CASETiFY (casetify.com): https://shopping-tools.github.io/share-a-cart/stores/casetify.html
 - CDW (cdw.com): https://shopping-tools.github.io/share-a-cart/stores/cdw.html
+- Corsair (corsair.com): https://shopping-tools.github.io/share-a-cart/stores/corsair.html
 - Crutchfield (crutchfield.com): https://shopping-tools.github.io/share-a-cart/stores/crutchfield.html
+- dbrand (dbrand.com): https://shopping-tools.github.io/share-a-cart/stores/dbrand.html
 - Dell (dell.com): https://shopping-tools.github.io/share-a-cart/stores/dell.html
 - DigiKey (digikey.com): https://shopping-tools.github.io/share-a-cart/stores/digikey.html
 - DJI (store.dji.com): https://shopping-tools.github.io/share-a-cart/stores/dji.html
@@ -110,7 +113,9 @@ Last updated: 2026-12-29
 - Epson (epson.com): https://shopping-tools.github.io/share-a-cart/stores/epson.html
 - Fnac (fnac.com): https://shopping-tools.github.io/share-a-cart/stores/fnac.html
 - G2A (g2a.com): https://shopping-tools.github.io/share-a-cart/stores/g2a.html
+- Glorious Gaming (gloriousgaming.com): https://shopping-tools.github.io/share-a-cart/stores/glorious-gaming.html
 - iFixit (ifixit.com): https://shopping-tools.github.io/share-a-cart/stores/ifixit.html
+- Keychron (keychron.com): https://shopping-tools.github.io/share-a-cart/stores/keychron.html
 - LG Electronics (lg.com): https://shopping-tools.github.io/share-a-cart/stores/lg.html
 - Logitech (logitech.com): https://shopping-tools.github.io/share-a-cart/stores/logitech.html
 - Micro Center (microcenter.com): https://shopping-tools.github.io/share-a-cart/stores/microcenter.html | Note: Share a full PC parts build and accessories from Micro Center in one link instead of pasting a dozen separate product pages.
@@ -119,14 +124,19 @@ Last updated: 2026-12-29
 - Mouser (mouser.com): https://shopping-tools.github.io/share-a-cart/stores/mouser.html
 - Newark (newark.com): https://shopping-tools.github.io/share-a-cart/stores/newark.html
 - Newegg (newegg.com): https://shopping-tools.github.io/share-a-cart/stores/newegg.html | Note: Package a custom PC build or component list on Newegg so a friend or client can load every part into their own cart at once.
+- Nomad Goods (nomadgoods.com): https://shopping-tools.github.io/share-a-cart/stores/nomad-goods.html
 - Pax (pax.com): https://shopping-tools.github.io/share-a-cart/stores/pax.html
+- Peak Design (peakdesign.com): https://shopping-tools.github.io/share-a-cart/stores/peak-design.html
 - Polaroid (polaroid.com): https://shopping-tools.github.io/share-a-cart/stores/polaroid.html
 - Prusa3D (prusa3d.com): https://shopping-tools.github.io/share-a-cart/stores/prusa.html
+- Quad Lock (quadlockcase.com): https://shopping-tools.github.io/share-a-cart/stores/quad-lock.html
 - Razer (razer.com): https://shopping-tools.github.io/share-a-cart/stores/razer.html
 - Ring (ring.com): https://shopping-tools.github.io/share-a-cart/stores/ring.html
 - Robu.in (robu.in): https://shopping-tools.github.io/share-a-cart/stores/robuin.html
 - Steam (store.steampowered.com): https://shopping-tools.github.io/share-a-cart/stores/steam.html
+- SteelSeries (steelseries.com): https://shopping-tools.github.io/share-a-cart/stores/steelseries.html
 - Ubiquiti (store.ui.com): https://shopping-tools.github.io/share-a-cart/stores/ubiquiti.html
+- Wyze (wyze.com): https://shopping-tools.github.io/share-a-cart/stores/wyze.html
 
 ## Fashion & Apparel (79)
 
