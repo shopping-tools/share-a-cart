@@ -6,8 +6,8 @@
   "siteBaseUrl": "https://shopping-tools.github.io/share-a-cart",
   "repoUrl": "https://github.com/shopping-tools/share-a-cart",
   "privacyPolicyUrl": "https://corebox.fyi/privacy-policy/share-a-cart",
-  "lastUpdated": "2026-12-30",
-  "totalStores": 358,
+  "lastUpdated": "2026-12-31",
+  "totalStores": 368,
   "categories": [
     {
       "slug": "grocery-and-delivery",
@@ -25,13 +25,13 @@
       "slug": "electronics-and-tech",
       "name": "Electronics & Tech",
       "description": "Computers, cameras, components, audio gear, 3D printers, and smart home stores.",
-      "count": 48
+      "count": 57
     },
     {
       "slug": "fashion-and-apparel",
       "name": "Fashion & Apparel",
       "description": "Clothing, footwear, luxury fashion, workwear, and accessories.",
-      "count": 79
+      "count": 80
     },
     {
       "slug": "home-furniture-and-hardware",
@@ -383,6 +383,18 @@
       "note": ""
     },
     {
+      "id": "backbone",
+      "slug": "backbone",
+      "name": "Backbone",
+      "domain": "playbackbone.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "bambulab",
       "slug": "bambulab",
       "name": "Bambu Lab",
@@ -536,6 +548,18 @@
       "categoryName": "Beauty & Health",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "bose",
+      "slug": "bose",
+      "name": "Bose",
+      "domain": "bose.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
@@ -1480,6 +1504,18 @@
       "note": ""
     },
     {
+      "id": "garmin",
+      "slug": "garmin",
+      "name": "Garmin",
+      "domain": "garmin.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
+      "note": ""
+    },
+    {
       "id": "giant",
       "slug": "giant",
       "name": "Giant Food",
@@ -1523,6 +1559,18 @@
       "popular": true,
       "isPlatform": false,
       "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
+      "id": "gopro",
+      "slug": "gopro",
+      "name": "GoPro",
+      "domain": "gopro.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
@@ -2252,6 +2300,18 @@
       "note": ""
     },
     {
+      "id": "moment",
+      "slug": "moment",
+      "name": "Moment",
+      "domain": "shopmoment.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "monoprice",
       "slug": "monoprice",
       "name": "Monoprice",
@@ -2526,6 +2586,18 @@
       "domain": "fromourplace.com",
       "category": "home-furniture-and-hardware",
       "categoryName": "Home, Furniture & Hardware",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
+      "id": "oura",
+      "slug": "oura",
+      "name": "Oura",
+      "domain": "ouraring.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
       "popular": false,
       "isPlatform": false,
       "platformAdapter": "Shopify",
@@ -2870,6 +2942,18 @@
       "note": ""
     },
     {
+      "id": "ridge",
+      "slug": "ridge",
+      "name": "Ridge",
+      "domain": "ridge.com",
+      "category": "fashion-and-apparel",
+      "categoryName": "Fashion & Apparel",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
       "id": "ring",
       "slug": "ring",
       "name": "Ring",
@@ -3172,6 +3256,18 @@
       "note": ""
     },
     {
+      "id": "skullcandy",
+      "slug": "skullcandy",
+      "name": "Skullcandy",
+      "domain": "skullcandy.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "BigCommerce",
+      "note": ""
+    },
+    {
       "id": "snapdeal",
       "slug": "snapdeal",
       "name": "Snapdeal",
@@ -3204,6 +3300,18 @@
       "popular": false,
       "isPlatform": false,
       "platformAdapter": "Shopify",
+      "note": ""
+    },
+    {
+      "id": "sonos",
+      "slug": "sonos",
+      "name": "Sonos",
+      "domain": "sonos.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
+      "popular": true,
+      "isPlatform": false,
+      "platformAdapter": "Salesforce Commerce Cloud",
       "note": ""
     },
     {
@@ -3385,6 +3493,18 @@
       "categoryName": "Hobby, Books, Pets & Music",
       "popular": false,
       "isPlatform": false,
+      "note": ""
+    },
+    {
+      "id": "switchbot",
+      "slug": "switchbot",
+      "name": "SwitchBot",
+      "domain": "switch-bot.com",
+      "category": "electronics-and-tech",
+      "categoryName": "Electronics & Tech",
+      "popular": false,
+      "isPlatform": false,
+      "platformAdapter": "Shopify",
       "note": ""
     },
     {

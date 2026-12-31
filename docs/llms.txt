@@ -1,6 +1,6 @@
 # CartShare (Share Shopping Carts & Baskets)
 
-> Free Chrome extension (Manifest V3, v3.6.2) that lets shoppers share and receive full shopping carts in one click across 358+ supported online stores, grocers, and ecommerce platforms.
+> Free Chrome extension (Manifest V3, v3.6.2) that lets shoppers share and receive full shopping carts in one click across 368+ supported online stores, grocers, and ecommerce platforms.
 
 ## Quick facts
 
@@ -11,15 +11,15 @@
 - Price: Free ($0, no sign-up required)
 - How it works: Reads active cart items and quantities in Chrome, creates a 5-character cart code and short link, and loads all items additively into the recipient's cart on the same retailer.
 - Security: Runs locally in the browser; never accesses or transfers passwords or payment cards.
-- Supported store guides: 358 retailers plus automatic storefront detection for Shopify, BigCommerce, PrestaShop, Squarespace, Wix, Magento, VTEX, Shopline, and AmeriCommerce.
-- Last updated: 2026-12-30
+- Supported store guides: 368 retailers plus automatic storefront detection for Shopify, BigCommerce, PrestaShop, Squarespace, Wix, Magento, VTEX, Shopline, and AmeriCommerce.
+- Last updated: 2026-12-31
 
 ## Store categories
 
 - [Grocery & Delivery (35 stores)](https://shopping-tools.github.io/share-a-cart/categories/grocery-and-delivery.html): Supermarkets, wholesale clubs, meal delivery, and online grocery carts.
 - [General Retail & Marketplaces (42 stores)](https://shopping-tools.github.io/share-a-cart/categories/general-retail-and-marketplaces.html): Multi-category department stores and global online marketplaces.
-- [Electronics & Tech (48 stores)](https://shopping-tools.github.io/share-a-cart/categories/electronics-and-tech.html): Computers, cameras, components, audio gear, 3D printers, and smart home stores.
-- [Fashion & Apparel (79 stores)](https://shopping-tools.github.io/share-a-cart/categories/fashion-and-apparel.html): Clothing, footwear, luxury fashion, workwear, and accessories.
+- [Electronics & Tech (57 stores)](https://shopping-tools.github.io/share-a-cart/categories/electronics-and-tech.html): Computers, cameras, components, audio gear, 3D printers, and smart home stores.
+- [Fashion & Apparel (80 stores)](https://shopping-tools.github.io/share-a-cart/categories/fashion-and-apparel.html): Clothing, footwear, luxury fashion, workwear, and accessories.
 - [Home, Furniture & Hardware (61 stores)](https://shopping-tools.github.io/share-a-cart/categories/home-furniture-and-hardware.html): Furniture, home improvement, tools, kitchenware, and industrial supplies.
 - [Office, School & Business (24 stores)](https://shopping-tools.github.io/share-a-cart/categories/office-school-and-business.html): Office supplies, classroom materials, lab gear, custom print, and B2B procurement.
 - [Beauty & Health (22 stores)](https://shopping-tools.github.io/share-a-cart/categories/beauty-and-health.html): Skincare, cosmetics, personal care, and pharmacy retailers.
@@ -39,6 +39,7 @@
 - [ASOS (asos.com)](https://shopping-tools.github.io/share-a-cart/stores/asos.html)
 - [B&H Photo (bhphotovideo.com)](https://shopping-tools.github.io/share-a-cart/stores/bhphotovideo.html)
 - [Best Buy (bestbuy.com)](https://shopping-tools.github.io/share-a-cart/stores/bestbuy.html)
+- [Bose (bose.com)](https://shopping-tools.github.io/share-a-cart/stores/bose.html)
 - [Chewy (chewy.com)](https://shopping-tools.github.io/share-a-cart/stores/chewy.html)
 - [Costco (costco.com)](https://shopping-tools.github.io/share-a-cart/stores/costco.html)
 - [Crocs (crocs.com)](https://shopping-tools.github.io/share-a-cart/stores/crocs.html)
@@ -48,6 +49,7 @@
 - [eBay (ebay.com)](https://shopping-tools.github.io/share-a-cart/stores/ebay.html)
 - [Etsy (etsy.com)](https://shopping-tools.github.io/share-a-cart/stores/etsy.html)
 - [Fenty Beauty (fentybeauty.com)](https://shopping-tools.github.io/share-a-cart/stores/fenty-beauty.html)
+- [Garmin (garmin.com)](https://shopping-tools.github.io/share-a-cart/stores/garmin.html)
 - [Glossier (glossier.com)](https://shopping-tools.github.io/share-a-cart/stores/glossier.html)
 - [Gymshark (gymshark.com)](https://shopping-tools.github.io/share-a-cart/stores/gymshark.html)
 - [H&M (hm.com)](https://shopping-tools.github.io/share-a-cart/stores/hm.html)
@@ -70,6 +72,7 @@
 - [SHEIN (shein.com)](https://shopping-tools.github.io/share-a-cart/stores/shein.html)
 - [Shopify (shopify.com)](https://shopping-tools.github.io/share-a-cart/stores/shopify.html)
 - [SKIMS (skims.com)](https://shopping-tools.github.io/share-a-cart/stores/skims.html)
+- [Sonos (sonos.com)](https://shopping-tools.github.io/share-a-cart/stores/sonos.html)
 - [Stanley 1913 (stanley1913.com)](https://shopping-tools.github.io/share-a-cart/stores/stanley-1913.html)
 - [Target (target.com)](https://shopping-tools.github.io/share-a-cart/stores/target.html)
 - [Temu (temu.com)](https://shopping-tools.github.io/share-a-cart/stores/temu.html)
@@ -88,5 +91,5 @@
 
 ## Complete store index
 
-- [All 358 supported stores (plain text)](https://shopping-tools.github.io/share-a-cart/llms-full.txt)
+- [All 368 supported stores (plain text)](https://shopping-tools.github.io/share-a-cart/llms-full.txt)
 - [XML Sitemap](https://shopping-tools.github.io/share-a-cart/sitemap.xml)
