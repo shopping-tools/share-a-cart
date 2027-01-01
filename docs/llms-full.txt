@@ -1,31 +1,41 @@
 # CartShare Complete Supported Stores Directory
 
 Install CartShare for Chrome: https://chromewebstore.google.com/detail/cartshare-%E2%80%93-share-shoppin/ojmecjiodaapfepomkjjfaifonbobgmf?utm_source=llms-txt&utm_medium=geo&utm_campaign=share-a-cart
-Total supported stores and platforms: 368
-Last updated: 2026-12-31
+Total supported stores and platforms: 378
+Last updated: 2027-01-01
 
-## Grocery & Delivery (35)
+## Grocery & Delivery (45)
 
 - ASDA (asda.com): https://shopping-tools.github.io/share-a-cart/stores/asda.html
 - BJ's (bjs.com): https://shopping-tools.github.io/share-a-cart/stores/bjs.html
+- Blue Bottle Coffee (bluebottlecoffee.com): https://shopping-tools.github.io/share-a-cart/stores/blue-bottle-coffee.html
+- Chamberlain Coffee (chamberlaincoffee.com): https://shopping-tools.github.io/share-a-cart/stores/chamberlain-coffee.html
+- Chomps (chomps.com): https://shopping-tools.github.io/share-a-cart/stores/chomps.html
 - Costco (costco.com): https://shopping-tools.github.io/share-a-cart/stores/costco.html
+- Death Wish Coffee (deathwishcoffee.com): https://shopping-tools.github.io/share-a-cart/stores/death-wish-coffee.html
 - Domino's (dominos.com): https://shopping-tools.github.io/share-a-cart/stores/dominos.html
 - DoorDash (doordash.com): https://shopping-tools.github.io/share-a-cart/stores/doordash.html
 - Factor (factor75.com): https://shopping-tools.github.io/share-a-cart/stores/factor.html
+- Fly By Jing (flybyjing.com): https://shopping-tools.github.io/share-a-cart/stores/fly-by-jing.html
 - Food Lion (foodlion.com): https://shopping-tools.github.io/share-a-cart/stores/foodlion.html
 - FreshDirect (freshdirect.com): https://shopping-tools.github.io/share-a-cart/stores/freshdirect.html
 - Freshop (freshop.com): https://shopping-tools.github.io/share-a-cart/stores/freshop.html
 - Giant Food (giantfood.com): https://shopping-tools.github.io/share-a-cart/stores/giant.html
 - Grubhub (grubhub.com): https://shopping-tools.github.io/share-a-cart/stores/grubhub.html
 - H-E-B (heb.com): https://shopping-tools.github.io/share-a-cart/stores/heb.html
+- Hu Kitchen (hukitchen.com): https://shopping-tools.github.io/share-a-cart/stores/hu-kitchen.html
 - Instacart (instacart.com): https://shopping-tools.github.io/share-a-cart/stores/instacart.html | Note: CartShare reads the items and quantities from your active Instacart store cart and turns them into one link for shared household groceries or office restocks.
 - Kroger (kroger.com): https://shopping-tools.github.io/share-a-cart/stores/kroger.html
 - Loblaws (loblaws.ca): https://shopping-tools.github.io/share-a-cart/stores/loblaws.html
+- Magic Spoon (magicspoon.com): https://shopping-tools.github.io/share-a-cart/stores/magic-spoon.html
 - Meijer (meijer.com): https://shopping-tools.github.io/share-a-cart/stores/meijer.html
 - Mercato (mercato.com): https://shopping-tools.github.io/share-a-cart/stores/mercato.html
+- Momofuku Goods (shop.momofuku.com): https://shopping-tools.github.io/share-a-cart/stores/momofuku-goods.html
 - Monoprix (monoprix.fr): https://shopping-tools.github.io/share-a-cart/stores/monoprix.html
 - Noon Minutes (minutes.noon.com): https://shopping-tools.github.io/share-a-cart/stores/noonminutes.html
 - Ocado (ocado.com): https://shopping-tools.github.io/share-a-cart/stores/ocado.html
+- Olipop (drinkolipop.com): https://shopping-tools.github.io/share-a-cart/stores/olipop.html
+- Poppi (drinkpoppi.com): https://shopping-tools.github.io/share-a-cart/stores/poppi.html
 - Rosie (shop.rosieapp.com): https://shopping-tools.github.io/share-a-cart/stores/rosie.html
 - Safeway (safeway.com): https://shopping-tools.github.io/share-a-cart/stores/safeway.html
 - Sainsbury's (sainsburys.co.uk): https://shopping-tools.github.io/share-a-cart/stores/sainsburys.html
